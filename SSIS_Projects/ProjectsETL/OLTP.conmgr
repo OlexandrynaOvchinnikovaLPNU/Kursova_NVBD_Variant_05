@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="OLTP"
+  DTS:DTSID="{3670339B-E6AD-488B-9C5B-B04AAC1AC13E}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=EVA-02;User ID=sa;Initial Catalog=ProjectsDB;Provider=MSOLEDBSQL19.1;Persist Security Info=True;Trust Server Certificate=True;Application Name=SSIS-ProjectsETL-{3670339B-E6AD-488B-9C5B-B04AAC1AC13E}EVA-02.ProjectsDB.sa;Auto Translate=False;">
+      <DTS:Password
+        DTS:Name="Password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAce9kd2vReE+gOnLHSwhH8gAAAAACAAAAAAAQZgAAAAEAACAAAADwmlkZJtqQ+HvYUZEgpEU70WRE/7xCFwMsMu/jehFCnwAAAAAOgAAAAAIAACAAAADF4qH2GxFIPvdVNB1YmDwGHAFN7ydvzaF5zp+iPQ6phXAAAAD0Um4abal9kZsTcwn3l+isNBHFcHNdv+e2qYie/uhTP97hxnV29MrUUYpGSt/NlG5qUqLKH2bY9bIFUe8nHFH/uL10rTzNII4yCgsYhLP1rmVoyePdPQa7ygkCNLaBqBEYCgusE2mZ2YDMqYnCu5HYQAAAACw52rpTXpjvmP/LdZZWc7Xlmt3qMGWXn/tx6N+ToNtyW8NOEzR0Ns2K7ItBtJ7nlg8aF6WtUMHfBnHtn88q1yo=</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
