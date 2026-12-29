@@ -1,8 +1,6 @@
-/* Крок 6: функції та збережені процедури. Запускати ПІСЛЯ генерації даних. */
 USE ProjectsDB;
 GO
 
-/* Ставка виконавця на дату (за історією посад) */
 CREATE OR ALTER FUNCTION dbo.fn_GetHourlyRate (@EmployeeID INT, @OnDate DATE)
 RETURNS DECIMAL(8,2)
 AS
@@ -17,7 +15,7 @@ BEGIN
 END;
 GO
 
-/* Завантаженість виконавців за період (для звіту №4) */
+
 CREATE OR ALTER FUNCTION dbo.fn_EmployeeWorkload (@DateFrom DATE, @DateTo DATE)
 RETURNS TABLE
 AS
@@ -35,7 +33,7 @@ RETURN
 );
 GO
 
-/* Додавання звіту про роботу зі ставкою за історією посад */
+
 CREATE OR ALTER PROCEDURE dbo.usp_AddWorkReport
     @ProjectID   INT,
     @EmployeeID  INT,
@@ -58,8 +56,6 @@ BEGIN
 END;
 GO
 
-/* Місячне нарахування зарплати: оклад за чинною посадою + доплата за понаднормові
-   (> 168 год × ставка × 1.5); податок 19.5% (ПДФО 18% + військовий збір 1.5%). */
 CREATE OR ALTER PROCEDURE dbo.usp_CalculateMonthlySalary
     @Year  SMALLINT,
     @Month TINYINT
@@ -96,7 +92,7 @@ BEGIN
 END;
 GO
 
-/* Закриття проекту */
+
 CREATE OR ALTER PROCEDURE dbo.usp_CloseProject
     @ProjectID INT,
     @EndDate   DATE = NULL
@@ -124,7 +120,7 @@ BEGIN
 END;
 GO
 
-/* Фінансове зведення по проекту (для звіту №5) */
+
 CREATE OR ALTER PROCEDURE dbo.usp_ProjectFinancialSummary
     @ProjectID INT
 AS

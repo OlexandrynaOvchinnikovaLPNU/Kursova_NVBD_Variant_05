@@ -1,8 +1,6 @@
-/* Крок 3: UNIQUE, CHECK, FOREIGN KEY */
 USE ProjectsDB;
 GO
 
-/* ---------- UNIQUE ---------- */
 ALTER TABLE dbo.ProjectCategories ADD CONSTRAINT UQ_ProjectCategories_Name   UNIQUE (CategoryName);
 ALTER TABLE dbo.WorkTypes         ADD CONSTRAINT UQ_WorkTypes_Name           UNIQUE (WorkTypeName);
 ALTER TABLE dbo.Positions         ADD CONSTRAINT UQ_Positions_Name           UNIQUE (PositionName);
@@ -15,7 +13,7 @@ ALTER TABLE dbo.Salaries          ADD CONSTRAINT UQ_Salaries_Emp_Period      UNI
 ALTER TABLE dbo.EmployeePositions ADD CONSTRAINT UQ_EmpPositions_Emp_From    UNIQUE (EmployeeID, ValidFrom);
 GO
 
-/* ---------- CHECK ---------- */
+
 ALTER TABLE dbo.Positions ADD CONSTRAINT CK_Positions_Salary
     CHECK (MinMonthlySalary > 0 AND MaxMonthlySalary >= MinMonthlySalary);
 
@@ -56,7 +54,7 @@ ALTER TABLE dbo.Salaries ADD CONSTRAINT CK_Salaries_Amounts CHECK (BaseAmount >=
 ALTER TABLE dbo.Salaries ADD CONSTRAINT CK_Salaries_Status  CHECK (PaymentStatus IN ('Pending','Paid'));
 GO
 
-/* ---------- FOREIGN KEY ---------- */
+
 ALTER TABLE dbo.EmployeePositions ADD CONSTRAINT FK_EmpPositions_Employees FOREIGN KEY (EmployeeID) REFERENCES dbo.Employees(EmployeeID);
 ALTER TABLE dbo.EmployeePositions ADD CONSTRAINT FK_EmpPositions_Positions FOREIGN KEY (PositionID) REFERENCES dbo.Positions(PositionID);
 

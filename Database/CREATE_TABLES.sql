@@ -1,8 +1,6 @@
-/* Крок 2: таблиці (3НФ) */
 USE ProjectsDB;
 GO
 
-/* ---------- Довідники ---------- */
 CREATE TABLE dbo.ProjectCategories (
     CategoryID      INT IDENTITY(1,1) NOT NULL,
     CategoryName    NVARCHAR(100)     NOT NULL,
@@ -25,7 +23,7 @@ CREATE TABLE dbo.Positions (
     CONSTRAINT PK_Positions PRIMARY KEY (PositionID)
 );
 
-/* ---------- Замовники (довідникова таблиця, >= 100 000 записів) ---------- */
+
 CREATE TABLE dbo.Customers (
     CustomerID      INT IDENTITY(1,1) NOT NULL,
     CustomerName    NVARCHAR(200)     NOT NULL,
@@ -39,7 +37,7 @@ CREATE TABLE dbo.Customers (
     CONSTRAINT PK_Customers PRIMARY KEY (CustomerID)
 );
 
-/* ---------- Виконавці ---------- */
+
 CREATE TABLE dbo.Employees (
     EmployeeID      INT IDENTITY(1,1) NOT NULL,
     FirstName       NVARCHAR(60)      NOT NULL,
@@ -52,8 +50,6 @@ CREATE TABLE dbo.Employees (
     CONSTRAINT PK_Employees PRIMARY KEY (EmployeeID)
 );
 
-/* Історія посад виконавця (джерело для SCD Type 2 у сховищі).
-   ValidTo IS NULL = поточний запис. */
 CREATE TABLE dbo.EmployeePositions (
     EmployeePositionID INT IDENTITY(1,1) NOT NULL,
     EmployeeID         INT               NOT NULL,
@@ -65,7 +61,7 @@ CREATE TABLE dbo.EmployeePositions (
     CONSTRAINT PK_EmployeePositions PRIMARY KEY (EmployeePositionID)
 );
 
-/* ---------- Проекти ---------- */
+
 CREATE TABLE dbo.Projects (
     ProjectID       INT IDENTITY(1,1) NOT NULL,
     ProjectCode     NVARCHAR(20)      NOT NULL,
@@ -82,7 +78,6 @@ CREATE TABLE dbo.Projects (
     CONSTRAINT PK_Projects PRIMARY KEY (ProjectID)
 );
 
-/* Призначення виконавців на проекти */
 CREATE TABLE dbo.ProjectAssignments (
     AssignmentID      INT IDENTITY(1,1) NOT NULL,
     ProjectID         INT               NOT NULL,
@@ -94,7 +89,7 @@ CREATE TABLE dbo.ProjectAssignments (
     CONSTRAINT PK_ProjectAssignments PRIMARY KEY (AssignmentID)
 );
 
-/* ---------- Звіти про роботу (основна таблиця фактів, >= 500 000) ---------- */
+
 CREATE TABLE dbo.WorkReports (
     ReportID        BIGINT IDENTITY(1,1) NOT NULL,
     ProjectID       INT               NOT NULL,
@@ -109,7 +104,7 @@ CREATE TABLE dbo.WorkReports (
     CONSTRAINT PK_WorkReports PRIMARY KEY (ReportID)
 );
 
-/* ---------- Рахунки замовникам ---------- */
+
 CREATE TABLE dbo.Invoices (
     InvoiceID       INT IDENTITY(1,1) NOT NULL,
     InvoiceNumber   NVARCHAR(30)      NOT NULL,
@@ -123,7 +118,7 @@ CREATE TABLE dbo.Invoices (
     CONSTRAINT PK_Invoices PRIMARY KEY (InvoiceID)
 );
 
-/* ---------- Зарплата ---------- */
+
 CREATE TABLE dbo.Salaries (
     SalaryID        BIGINT IDENTITY(1,1) NOT NULL,
     EmployeeID      INT               NOT NULL,

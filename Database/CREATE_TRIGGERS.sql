@@ -1,11 +1,7 @@
-/* Крок 5: тригери складних бізнес-правил.
-   Запускати ПІСЛЯ генерації даних. */
 USE ProjectsDB;
 GO
 
-/* БП-1: звіт про роботу можливий лише для призначеного на проект виконавця,
-         не раніше старту проекту, не для скасованого проекту,
-         сумарно не більше 16 год на добу на виконавця. */
+
 CREATE OR ALTER TRIGGER dbo.trg_WorkReports_Validate
 ON dbo.WorkReports
 AFTER INSERT, UPDATE
@@ -48,7 +44,7 @@ BEGIN
 END;
 GO
 
-/* БП-2: періоди посад одного виконавця не можуть перетинатися. */
+
 CREATE OR ALTER TRIGGER dbo.trg_EmployeePositions_NoOverlap
 ON dbo.EmployeePositions
 AFTER INSERT, UPDATE
@@ -70,7 +66,7 @@ BEGIN
 END;
 GO
 
-/* БП-3: статус рахунка автоматично залежить від сплаченої суми і терміну. */
+
 CREATE OR ALTER TRIGGER dbo.trg_Invoices_SetStatus
 ON dbo.Invoices
 AFTER INSERT, UPDATE
