@@ -1,0 +1,1 @@
+SELECT SERVERPROPERTY('Edition') AS Edition;
