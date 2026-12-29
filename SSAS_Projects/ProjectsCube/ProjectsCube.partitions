@@ -1,0 +1,1646 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="f1badecb-678d-4002-9810-a394e931e8ec" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>ProjectsCube</ID>
+  <MeasureGroups>
+    <MeasureGroup>
+      <ID>Fact Work Report</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="8b11d910-86c3-4b3f-a366-ffa84748d309">
+          <ID>Fact Work Report</ID>
+          <Name>Work Reports 2021</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="QueryBinding" dwd:design-time-name="40365803-53bc-4909-b140-2377913a24bd">
+            <DataSourceID>Projects DW</DataSourceID>
+            <QueryDefinition>SELECT * FROM dbo.FactWorkReport WHERE DateKey &lt; 20220101</QueryDefinition>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <EstimatedRows>5348</EstimatedRows>
+          <AggregationDesignID>AggregationDesign</AggregationDesignID>
+        </Partition>
+        <Partition dwd:design-time-name="9a913600-abb8-4efe-b188-d5afc3c62ed4">
+          <ID>Work Reports 2022</ID>
+          <Name>Work Reports 2022</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="QueryBinding" dwd:design-time-name="959191d5-d3a5-4ec1-9b0f-cf57b36b9efc">
+            <DataSourceID>Projects DW</DataSourceID>
+            <QueryDefinition>SELECT * FROM dbo.FactWorkReport WHERE DateKey BETWEEN 20220101 AND 20221231</QueryDefinition>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <AggregationDesignID>AggregationDesign</AggregationDesignID>
+        </Partition>
+        <Partition dwd:design-time-name="c1c1a9f5-28b5-4556-9b4d-0bad8d99b6dd">
+          <ID>Work Reports 2023</ID>
+          <Name>Work Reports 2023</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="QueryBinding" dwd:design-time-name="a19c0d79-6251-40de-a227-bad2fbfae4b5">
+            <DataSourceID>Projects DW</DataSourceID>
+            <QueryDefinition>SELECT * FROM dbo.FactWorkReport WHERE DateKey BETWEEN 20230101 AND 20231231</QueryDefinition>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <AggregationDesignID>AggregationDesign</AggregationDesignID>
+        </Partition>
+        <Partition dwd:design-time-name="3abc38c0-eb38-443f-87a1-f3246ad85a06">
+          <ID>Work Reports 2024</ID>
+          <Name>Work Reports 2024</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="QueryBinding" dwd:design-time-name="692d6f25-e418-4f32-969a-cb62c7db1aa7">
+            <DataSourceID>Projects DW</DataSourceID>
+            <QueryDefinition>SELECT * FROM dbo.FactWorkReport WHERE DateKey BETWEEN 20240101 AND 20241231</QueryDefinition>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <AggregationDesignID>AggregationDesign</AggregationDesignID>
+        </Partition>
+        <Partition dwd:design-time-name="ca8b0ad5-dd86-42cb-90da-4f635887db7d">
+          <ID>Work Reports 2025</ID>
+          <Name>Work Reports 2025</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="QueryBinding" dwd:design-time-name="9e923a9e-80d4-4758-850c-7c19d394557d">
+            <DataSourceID>Projects DW</DataSourceID>
+            <QueryDefinition>SELECT * FROM dbo.FactWorkReport WHERE DateKey BETWEEN 20250101 AND 20251231</QueryDefinition>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <AggregationDesignID>AggregationDesign</AggregationDesignID>
+        </Partition>
+        <Partition dwd:design-time-name="557ce61d-aecf-4479-8f22-d903a32b9175">
+          <ID>Work Reports 2026</ID>
+          <Name>Work Reports 2026</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="QueryBinding" dwd:design-time-name="fc58ea7d-ecab-4a26-b9ac-22ec8f843620">
+            <DataSourceID>Projects DW</DataSourceID>
+            <QueryDefinition>SELECT * FROM dbo.FactWorkReport WHERE DateKey &gt;= 20260101</QueryDefinition>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <AggregationDesignID>AggregationDesign</AggregationDesignID>
+        </Partition>
+      </Partitions>
+      <AggregationDesigns>
+        <AggregationDesign>
+          <ID>AggregationDesign</ID>
+          <Name>AggregationDesign</Name>
+          <CreatedTimestamp>2026-11-13T13:33:37.223333Z</CreatedTimestamp>
+          <LastSchemaUpdate>2026-11-13T13:33:37.223333Z</LastSchemaUpdate>
+          <EstimatedRows>5348</EstimatedRows>
+          <Dimensions>
+            <Dimension>
+              <CubeDimensionID>VersionLabel</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Employee Key</AttributeID>
+                  <EstimatedCount>735</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Employee ID</AttributeID>
+                  <EstimatedCount>600</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Age Group</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Position ID</AttributeID>
+                  <EstimatedCount>10</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Monthly Salary</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Hourly Rate</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Experience Band</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Valid From</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Valid To</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Current</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Date</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Date Key</AttributeID>
+                  <EstimatedCount>6209</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Calendar Year</AttributeID>
+                  <EstimatedCount>17</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Month</AttributeID>
+                  <EstimatedCount>204</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Week Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Week Of Year</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Holiday</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Work Day</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Quarter</AttributeID>
+                  <EstimatedCount>68</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Project</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Project Key</AttributeID>
+                  <EstimatedCount>5500</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Category ID</AttributeID>
+                  <EstimatedCount>10</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Manager ID</AttributeID>
+                  <EstimatedCount>42</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Start Date</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Project Status</AttributeID>
+                  <EstimatedCount>5</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Priority</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Budget Amount</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>WorkTypeName</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Work Type Key</AttributeID>
+                  <EstimatedCount>12</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Billable</AttributeID>
+                  <EstimatedCount>2</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+          </Dimensions>
+          <Aggregations>
+            <Aggregation>
+              <ID>Aggregation 0</ID>
+              <Name>Aggregation 0</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>VersionLabel</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Category ID</AttributeID>
+                    </Attribute>
+                    <Attribute>
+                      <AttributeID>Project Status</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>WorkTypeName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Is Billable</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 1</ID>
+              <Name>Aggregation 1</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>VersionLabel</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Position ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Project Status</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>WorkTypeName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Is Billable</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 2</ID>
+              <Name>Aggregation 2</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>VersionLabel</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Project Status</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>WorkTypeName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Work Type Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 3</ID>
+              <Name>Aggregation 3</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>VersionLabel</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Manager ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>WorkTypeName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Is Billable</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 4</ID>
+              <Name>Aggregation 4</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>VersionLabel</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Quarter</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>WorkTypeName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Is Billable</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 5</ID>
+              <Name>Aggregation 5</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>VersionLabel</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Calendar Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Project Status</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>WorkTypeName</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+          </Aggregations>
+        </AggregationDesign>
+      </AggregationDesigns>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Invoice</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="c6c1957b-0d5a-453a-bbba-864c1c494817">
+          <ID>Fact Invoice</ID>
+          <Name>Fact Invoice</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="d446d705-6493-4f91-9249-58aacdcf5504">
+            <DataSourceViewID>ProjectsDW</DataSourceViewID>
+            <TableID>dbo_FactInvoice</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <EstimatedRows>12757</EstimatedRows>
+          <AggregationDesignID>AggregationDesign</AggregationDesignID>
+        </Partition>
+      </Partitions>
+      <AggregationDesigns>
+        <AggregationDesign>
+          <ID>AggregationDesign</ID>
+          <Name>AggregationDesign</Name>
+          <CreatedTimestamp>2026-11-13T13:38:03.37Z</CreatedTimestamp>
+          <LastSchemaUpdate>2026-11-13T13:38:03.37Z</LastSchemaUpdate>
+          <EstimatedRows>12757</EstimatedRows>
+          <Dimensions>
+            <Dimension>
+              <CubeDimensionID>Project</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Project Key</AttributeID>
+                  <EstimatedCount>5500</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Category ID</AttributeID>
+                  <EstimatedCount>10</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Manager ID</AttributeID>
+                  <EstimatedCount>42</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Start Date</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Project Status</AttributeID>
+                  <EstimatedCount>5</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Priority</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Budget Amount</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>CustomerName</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Customer Key</AttributeID>
+                  <EstimatedCount>100000</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Customer Type</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Country</AttributeID>
+                  <EstimatedCount>4</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>City</AttributeID>
+                  <EstimatedCount>18</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Customer Status</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>StatusName</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Invoice Status Key</AttributeID>
+                  <EstimatedCount>5</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Open</AttributeID>
+                  <EstimatedCount>2</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Date</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Date Key</AttributeID>
+                  <EstimatedCount>6209</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Calendar Year</AttributeID>
+                  <EstimatedCount>17</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Month</AttributeID>
+                  <EstimatedCount>204</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Week Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Week Of Year</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Holiday</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Work Day</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Quarter</AttributeID>
+                  <EstimatedCount>68</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Due Date</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Date Key</AttributeID>
+                  <EstimatedCount>6209</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Calendar Year</AttributeID>
+                  <EstimatedCount>17</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Month</AttributeID>
+                  <EstimatedCount>204</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Week Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Week Of Year</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Holiday</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Work Day</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Quarter</AttributeID>
+                  <EstimatedCount>68</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+          </Dimensions>
+          <Aggregations>
+            <Aggregation>
+              <ID>Aggregation 0</ID>
+              <Name>Aggregation 0</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Invoice Status Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Calendar Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 1</ID>
+              <Name>Aggregation 1</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Invoice Status Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Calendar Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 2</ID>
+              <Name>Aggregation 2</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Project Status</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Is Open</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Calendar Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 3</ID>
+              <Name>Aggregation 3</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Project Status</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Is Open</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Calendar Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 4</ID>
+              <Name>Aggregation 4</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>City</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Invoice Status Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 5</ID>
+              <Name>Aggregation 5</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Project Status</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>City</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Is Open</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 6</ID>
+              <Name>Aggregation 6</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Project Status</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Country</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Invoice Status Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 7</ID>
+              <Name>Aggregation 7</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Category ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Country</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Invoice Status Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 8</ID>
+              <Name>Aggregation 8</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Manager ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Invoice Status Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 9</ID>
+              <Name>Aggregation 9</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Category ID</AttributeID>
+                    </Attribute>
+                    <Attribute>
+                      <AttributeID>Project Status</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Invoice Status Key</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation a</ID>
+              <Name>Aggregation a</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Country</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Is Open</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Calendar Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation b</ID>
+              <Name>Aggregation b</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Country</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Is Open</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Calendar Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation c</ID>
+              <Name>Aggregation c</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Is Open</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Quarter</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation d</ID>
+              <Name>Aggregation d</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Is Open</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Quarter</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation e</ID>
+              <Name>Aggregation e</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Is Open</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation f</ID>
+              <Name>Aggregation f</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Manager ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Country</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 10</ID>
+              <Name>Aggregation 10</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Category ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Calendar Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 11</ID>
+              <Name>Aggregation 11</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Category ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Calendar Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 12</ID>
+              <Name>Aggregation 12</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Category ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>City</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 13</ID>
+              <Name>Aggregation 13</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Category ID</AttributeID>
+                    </Attribute>
+                    <Attribute>
+                      <AttributeID>Project Status</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Country</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 14</ID>
+              <Name>Aggregation 14</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Month</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 15</ID>
+              <Name>Aggregation 15</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Month</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 16</ID>
+              <Name>Aggregation 16</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Manager ID</AttributeID>
+                    </Attribute>
+                    <Attribute>
+                      <AttributeID>Project Status</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 17</ID>
+              <Name>Aggregation 17</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Country</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Quarter</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 18</ID>
+              <Name>Aggregation 18</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Country</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Quarter</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 19</ID>
+              <Name>Aggregation 19</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Project</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>CustomerName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>StatusName</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Calendar Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Due Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Calendar Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+          </Aggregations>
+        </AggregationDesign>
+      </AggregationDesigns>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Salary</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="d1e8c8fd-5fe6-439c-80df-878f3d5dd270">
+          <ID>Fact Salary</ID>
+          <Name>Fact Salary</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="b780a471-bf34-4417-9810-e73e75067892">
+            <DataSourceViewID>ProjectsDW</DataSourceViewID>
+            <TableID>dbo_FactSalary</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <EstimatedRows>27223</EstimatedRows>
+          <AggregationDesignID>AggregationDesign</AggregationDesignID>
+        </Partition>
+      </Partitions>
+      <AggregationDesigns>
+        <AggregationDesign>
+          <ID>AggregationDesign</ID>
+          <Name>AggregationDesign</Name>
+          <CreatedTimestamp>2026-11-13T13:39:14.21Z</CreatedTimestamp>
+          <LastSchemaUpdate>2026-11-13T13:39:14.21Z</LastSchemaUpdate>
+          <EstimatedRows>27223</EstimatedRows>
+          <Dimensions>
+            <Dimension>
+              <CubeDimensionID>VersionLabel</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Employee Key</AttributeID>
+                  <EstimatedCount>735</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Employee ID</AttributeID>
+                  <EstimatedCount>600</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Age Group</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Position ID</AttributeID>
+                  <EstimatedCount>10</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Monthly Salary</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Hourly Rate</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Experience Band</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Valid From</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Valid To</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Current</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Date</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Date Key</AttributeID>
+                  <EstimatedCount>6209</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Calendar Year</AttributeID>
+                  <EstimatedCount>17</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Month</AttributeID>
+                  <EstimatedCount>204</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Day Of Week Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Week Of Year</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Holiday</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Work Day</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Year Quarter</AttributeID>
+                  <EstimatedCount>68</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+          </Dimensions>
+          <Aggregations>
+            <Aggregation>
+              <ID>Aggregation 0</ID>
+              <Name>Aggregation 0</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>VersionLabel</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Month</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 1</ID>
+              <Name>Aggregation 1</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>VersionLabel</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Position ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 2</ID>
+              <Name>Aggregation 2</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>VersionLabel</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Position ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Year Quarter</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 3</ID>
+              <Name>Aggregation 3</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>VersionLabel</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Employee ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Date</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+          </Aggregations>
+        </AggregationDesign>
+      </AggregationDesigns>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>q Project Financials</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="92b253ff-3aa2-4d94-b619-5e31dea18303">
+          <ID>q Project Financials</ID>
+          <Name>q Project Financials</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="7414e292-6b28-4db8-a4f5-0fe28f43f1de">
+            <DataSourceViewID>ProjectsDW</DataSourceViewID>
+            <TableID>qProjectFinancials</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Work Reports</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="2373771f-9c0d-4b7c-8f86-5ccfe9ea8fd3">
+          <ID>Fact Work Report</ID>
+          <Name>Fact Work Report</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="ce7cc8fe-28fc-4b64-9ded-6a90b67ee652">
+            <DataSourceViewID>ProjectsDW</DataSourceViewID>
+            <TableID>dbo_FactWorkReport</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Invoices</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="63cf7b2e-3e99-4e20-98d7-4648c11098f5">
+          <ID>Fact Invoice</ID>
+          <Name>Fact Invoice</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="f4256e4e-ead8-4d25-bbd8-527b3d333ea7">
+            <DataSourceViewID>ProjectsDW</DataSourceViewID>
+            <TableID>dbo_FactInvoice</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+  </MeasureGroups>
+</Cube>

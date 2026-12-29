@@ -1,0 +1,901 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="b7d46eba-0297-4e6c-ac8a-be41bb90c169" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>ProjectsDW</ID>
+  <Name>ProjectsDW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout>
+              <dds>
+                <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="23" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-6364" scrolltop="-2444" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="27157" y="13864" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+                  <font>
+                    <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+                  </font>
+                  <mouseicon>
+                    <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+                  </mouseicon>
+                </diagram>
+                <layoutmanager>
+                  <ddsxmlobj />
+                </layoutmanager>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimCustomer" left="5268" top="11227" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3196" height="4826" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e00007c0c0000da120000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DimCustomer" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimDate" left="7098" top="0" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="3747" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000a30e000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DimDate" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimEmployee" left="20" top="7313" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="4678" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e00004612000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DimEmployee" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimInvoiceStatus" left="16933" top="12091" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3366" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000260d000003090000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DimInvoiceStatus" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimProject" left="18855" top="2948" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="4001" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000a10f000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DimProject" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimWorkType" left="13923" top="6426" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="3239" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000a70c000003090000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DimWorkType" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactInvoice" left="9727" top="11057" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="3366" height="4826" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000260d0000da120000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_FactInvoice" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactSalary" left="1544" top="87" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="3154" height="4826" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000520c0000da120000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_FactSalary" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactWorkReport" left="13414" top="-239" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="3154" height="4826" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000520c0000da120000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_FactWorkReport" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8164" top="11041" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="1863" height="2179" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FI_Customer]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="7" sourceattachpoint="11" destattachpoint="16" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="8464" y="11440" />
+                    <point x="9194" y="11440" />
+                    <point x="9194" y="12920" />
+                    <point x="9727" y="12920" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9122" top="4501" logicalid="11" controlid="11" masterid="0" hint1="0" hint2="0" width="2588" height="6856" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FI_IssueDate]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="7" sourceattachpoint="9" destattachpoint="4" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="9521" y="5000" />
+                    <point x="9521" y="8028" />
+                    <point x="11410" y="8028" />
+                    <point x="11410" y="11057" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="12793" top="12295" logicalid="12" controlid="12" masterid="0" hint1="0" hint2="0" width="4440" height="1475" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FI_Status]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="7" sourceattachpoint="10" destattachpoint="19" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="16933" y="12694" />
+                    <point x="14293" y="12694" />
+                    <point x="14293" y="13470" />
+                    <point x="13093" y="13470" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="11660" top="7449" logicalid="13" controlid="13" masterid="0" hint1="0" hint2="0" width="9595" height="3908" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FI_Project]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="7" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="20855" y="7948" />
+                    <point x="20855" y="9813" />
+                    <point x="11960" y="9813" />
+                    <point x="11960" y="11057" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7472" top="4501" logicalid="14" controlid="14" masterid="0" hint1="0" hint2="0" width="3688" height="6856" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FI_DueDate]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="7" sourceattachpoint="3" destattachpoint="2" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="7871" y="5000" />
+                    <point x="7871" y="8028" />
+                    <point x="10860" y="8028" />
+                    <point x="10860" y="11057" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1960" top="4613" logicalid="15" controlid="15" masterid="0" hint1="0" hint2="0" width="1461" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FS_Employee]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="8" sourceattachpoint="8" destattachpoint="5" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="2359" y="7313" />
+                    <point x="2359" y="6113" />
+                    <point x="3121" y="6113" />
+                    <point x="3121" y="4913" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4398" top="2101" logicalid="16" controlid="16" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FS_Month]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="8" sourceattachpoint="22" destattachpoint="19" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="7098" y="2500" />
+                    <point x="4698" y="2500" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="16268" top="2849" logicalid="17" controlid="17" masterid="0" hint1="0" hint2="0" width="2887" height="1275" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FWR_Project]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="9" sourceattachpoint="14" destattachpoint="25" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="18855" y="3248" />
+                    <point x="17684" y="3248" />
+                    <point x="17684" y="3824" />
+                    <point x="16568" y="3824" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="10545" top="774" logicalid="18" controlid="18" masterid="0" hint1="0" hint2="0" width="3169" height="2126" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FWR_Date]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="9" sourceattachpoint="23" destattachpoint="14" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="10845" y="2500" />
+                    <point x="12045" y="2500" />
+                    <point x="12045" y="1074" />
+                    <point x="13414" y="1074" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="14043" top="4287" logicalid="19" controlid="19" masterid="0" hint1="0" hint2="0" width="799" height="2639" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FWR_WorkType]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="9" sourceattachpoint="0" destattachpoint="3" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="14442" y="6426" />
+                    <point x="14442" y="5478" />
+                    <point x="14441" y="5478" />
+                    <point x="14441" y="4587" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4398" top="2424" logicalid="20" controlid="20" masterid="0" hint1="0" hint2="0" width="9316" height="7789" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FWR_Employee]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="9" sourceattachpoint="27" destattachpoint="20" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="4698" y="9813" />
+                    <point x="8971" y="9813" />
+                    <point x="8971" y="2724" />
+                    <point x="13414" y="2724" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="qProjectFinancials" left="9822" top="7631" logicalid="21" controlid="21" masterid="0" hint1="0" hint2="0" width="3245" height="2907" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000ad0c00005b0b0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="qProjectFinancials" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="12767" top="7249" logicalid="22" controlid="22" masterid="0" hint1="0" hint2="0" width="6388" height="1035" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[qProjectFinancials-DimProject]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="21" sourceattachpoint="30" destattachpoint="11" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="18855" y="7648" />
+                    <point x="15961" y="7648" />
+                    <point x="15961" y="7984" />
+                    <point x="13067" y="7984" />
+                  </connector>
+                </ddscontrol>
+              </dds>
+</DiagramLayout>
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>-6364</DiagramViewPortLeft>
+            <DiagramViewPortTop>-2444</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>75</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Projects DW</DataSourceID>
+  <Schema>
+    <xs:schema id="ProjectsDW" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="ProjectsDW" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="2fccba54-0a41-4c89-8bff-7ee1e7e9fd3d">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_DimCustomer" msprop:design-time-name="e0875d34-19a0-4ae3-91af-f53e7ad918c6" msprop:FriendlyName="DimCustomer" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="DimCustomer">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CustomerKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="CustomerKey" msprop:DbColumnName="CustomerKey" msprop:design-time-name="195ae8c1-d4de-49a3-b46f-85a724ee2d51" type="xs:int" />
+                  <xs:element name="CustomerID" msprop:FriendlyName="CustomerID" msprop:DbColumnName="CustomerID" msprop:design-time-name="986f4624-f121-41d9-a8fe-80f128296000" type="xs:int" />
+                  <xs:element name="CustomerName" msprop:FriendlyName="CustomerName" msprop:DbColumnName="CustomerName" msprop:design-time-name="10534154-9137-4e63-b70a-e3c84c1411fd">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="200" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CustomerType" msprop:FriendlyName="CustomerType" msprop:DbColumnName="CustomerType" msprop:design-time-name="6dfe26c9-27ad-4975-8de4-d836186f5462">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Country" msprop:FriendlyName="Country" msprop:DbColumnName="Country" msprop:design-time-name="6644c7e3-bda4-4bb2-84a9-dc16eff9f241">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="City" msprop:FriendlyName="City" msprop:DbColumnName="City" msprop:design-time-name="3a985c22-ed20-453a-8789-d604fab8ce82" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="80" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Email" msprop:FriendlyName="Email" msprop:DbColumnName="Email" msprop:design-time-name="58c89787-3643-40c6-9b56-85fca1b9998a">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="150" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CustomerStatus" msprop:FriendlyName="CustomerStatus" msprop:DbColumnName="CustomerStatus" msprop:design-time-name="a68dcdc2-5bf6-42fa-8f9c-3f32c9f168a6">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="RegisteredDate" msprop:FriendlyName="RegisteredDate" msprop:DbColumnName="RegisteredDate" msprop:design-time-name="10465e68-c436-4c3b-bd76-fc3fd27f4108" type="xs:dateTime" />
+                  <xs:element name="LoadedAt" msprop:FriendlyName="LoadedAt" msprop:DbColumnName="LoadedAt" msprop:design-time-name="4c2094bd-224e-48ed-8d30-878c0e30098b" type="xs:dateTime" />
+                  <xs:element name="UpdatedAt" msprop:FriendlyName="UpdatedAt" msprop:DbColumnName="UpdatedAt" msprop:design-time-name="853c96da-21e0-49fd-9d5c-dec49f2ac2a6" type="xs:dateTime" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimDate" msprop:design-time-name="151410c5-2020-4a63-b4c3-737674cc1ab4" msprop:FriendlyName="DimDate" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="DimDate">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DateKey" msprop:FriendlyName="DateKey" msprop:DbColumnName="DateKey" msprop:design-time-name="936eb6bd-84fb-447b-bd52-5891f20e4501" type="xs:int" />
+                  <xs:element name="FullDate" msprop:FriendlyName="FullDate" msprop:DbColumnName="FullDate" msprop:design-time-name="f015b24b-2a08-4424-921c-a59d89c563f9" type="xs:dateTime" />
+                  <xs:element name="CalendarYear" msprop:FriendlyName="CalendarYear" msprop:DbColumnName="CalendarYear" msprop:design-time-name="3ddffe77-7dab-4d59-acb7-f85207c91b18" type="xs:short" />
+                  <xs:element name="QuarterNumber" msprop:FriendlyName="QuarterNumber" msprop:DbColumnName="QuarterNumber" msprop:design-time-name="fc9fb6d7-5f45-4a88-8435-c2bfdd45c8af" type="xs:unsignedByte" />
+                  <xs:element name="QuarterName" msprop:FriendlyName="QuarterName" msprop:DbColumnName="QuarterName" msprop:design-time-name="44a85665-1113-4830-97ee-4d6ae8e91de9">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="QuarterYearName" msprop:FriendlyName="QuarterYearName" msprop:DbColumnName="QuarterYearName" msprop:design-time-name="6e6d39bb-661e-45a9-977b-4e8350dc5b8e">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="MonthNumber" msprop:FriendlyName="MonthNumber" msprop:DbColumnName="MonthNumber" msprop:design-time-name="ae2f686a-d5a1-46ac-bad1-1fdc6fe18575" type="xs:unsignedByte" />
+                  <xs:element name="MonthName" msprop:FriendlyName="MonthName" msprop:DbColumnName="MonthName" msprop:design-time-name="c5a771f4-4ae2-4101-903e-d49f62be74bf">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="YearMonth" msprop:FriendlyName="YearMonth" msprop:DbColumnName="YearMonth" msprop:design-time-name="4fb61c24-4d4d-4b97-9359-622c1e8a2ec7" type="xs:int" />
+                  <xs:element name="YearMonthName" msprop:FriendlyName="YearMonthName" msprop:DbColumnName="YearMonthName" msprop:design-time-name="6bb47849-a5cf-494c-8ec9-8b24966ec809">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="40" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DayOfMonth" msprop:FriendlyName="DayOfMonth" msprop:DbColumnName="DayOfMonth" msprop:design-time-name="0f6ba753-36f8-4d61-a84f-965d80a7707a" type="xs:unsignedByte" />
+                  <xs:element name="DayOfWeekNumber" msprop:FriendlyName="DayOfWeekNumber" msprop:DbColumnName="DayOfWeekNumber" msprop:design-time-name="608a2d8c-7212-4d90-ad86-772575259e63" type="xs:unsignedByte" />
+                  <xs:element name="DayOfWeekName" msprop:FriendlyName="DayOfWeekName" msprop:DbColumnName="DayOfWeekName" msprop:design-time-name="a486a3b5-1db1-44e8-88aa-bd426e063146">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="WeekOfYear" msprop:FriendlyName="WeekOfYear" msprop:DbColumnName="WeekOfYear" msprop:design-time-name="772d17d5-5498-49e1-9ff9-6e9508c0d934" type="xs:unsignedByte" />
+                  <xs:element name="IsWeekend" msprop:FriendlyName="IsWeekend" msprop:DbColumnName="IsWeekend" msprop:design-time-name="4ebb2191-08ed-4e6a-8b24-da53ffea6eae" type="xs:boolean" />
+                  <xs:element name="IsHoliday" msprop:FriendlyName="IsHoliday" msprop:DbColumnName="IsHoliday" msprop:design-time-name="d7ae1913-b5b6-4019-bc4d-f43969234b80" type="xs:boolean" />
+                  <xs:element name="IsWorkDay" msprop:FriendlyName="IsWorkDay" msprop:DbColumnName="IsWorkDay" msprop:design-time-name="54cd2da3-6506-4ef8-9ac3-9ea9140c1bdb" type="xs:boolean" />
+                  <xs:element name="DateLabel" msdata:ReadOnly="true" msprop:DbColumnName="DateLabel" msprop:IsLogical="True" msprop:ComputedColumnExpression="CONVERT(varchar(10), FullDate, 120)" msprop:design-time-name="f40e52e9-0307-4982-8bd2-c37332bf8a4d" msprop:Description="" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="YearQuarter" msdata:ReadOnly="true" msprop:DbColumnName="YearQuarter" msprop:IsLogical="True" msprop:ComputedColumnExpression="CalendarYear * 10 + QuarterNumber" msprop:design-time-name="aea4f0e9-0017-405e-93d3-d50003e04dbb" msprop:Description="" type="xs:int" minOccurs="0" />
+                  <xs:element name="WorkDayName" msdata:ReadOnly="true" msprop:DbColumnName="WorkDayName" msprop:IsLogical="True" msprop:ComputedColumnExpression="CASE WHEN IsWorkDay = 1 THEN N'Робочий день' ELSE N'Вихідний або свято' END" msprop:design-time-name="2a8b5544-a654-4946-9a8d-9c79d7ec8029" msprop:Description="">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="18" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="HolidayName" msdata:ReadOnly="true" msprop:DbColumnName="HolidayName" msprop:IsLogical="True" msprop:ComputedColumnExpression="CASE WHEN IsHoliday = 1 THEN N'Свято' ELSE N'Звичайний день' END" msprop:design-time-name="397c2385-a5fc-41d2-a8ff-a0a3bb5fa7ca" msprop:Description="">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="14" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimEmployee" msprop:design-time-name="6672ba85-7ca8-47b4-b642-2f69460aa415" msprop:FriendlyName="DimEmployee" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="DimEmployee">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="EmployeeKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="EmployeeKey" msprop:DbColumnName="EmployeeKey" msprop:design-time-name="0d968022-394f-4dd9-8a54-66cef006215e" type="xs:int" />
+                  <xs:element name="SourceEmployeePositionID" msprop:FriendlyName="SourceEmployeePositionID" msprop:DbColumnName="SourceEmployeePositionID" msprop:design-time-name="9acabeec-ce51-411d-b707-2326eb7fa405" type="xs:int" />
+                  <xs:element name="EmployeeID" msprop:FriendlyName="EmployeeID" msprop:DbColumnName="EmployeeID" msprop:design-time-name="0ba859b2-87ef-49d7-ba77-836a70d1b9fc" type="xs:int" />
+                  <xs:element name="FullName" msprop:FriendlyName="FullName" msprop:DbColumnName="FullName" msprop:design-time-name="76062119-59d2-4b7b-bbf6-bbae990442fb">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="150" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Email" msprop:FriendlyName="Email" msprop:DbColumnName="Email" msprop:design-time-name="a993d597-8397-44f1-80a1-9b34714eec00">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="150" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="AgeGroup" msprop:FriendlyName="AgeGroup" msprop:DbColumnName="AgeGroup" msprop:design-time-name="1fc5e6ed-c8ca-4518-ab8b-84444753db4f">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="HireDate" msprop:FriendlyName="HireDate" msprop:DbColumnName="HireDate" msprop:design-time-name="2a58db1f-c4fc-45d3-9730-9580520ea92f" type="xs:dateTime" />
+                  <xs:element name="TerminationDate" msprop:FriendlyName="TerminationDate" msprop:DbColumnName="TerminationDate" msprop:design-time-name="7920109f-75e0-4a78-8ff3-c63b3cba4b80" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="PositionID" msprop:FriendlyName="PositionID" msprop:DbColumnName="PositionID" msprop:design-time-name="a442865a-6743-4510-a9cc-519a0cd72999" type="xs:int" />
+                  <xs:element name="PositionName" msprop:FriendlyName="PositionName" msprop:DbColumnName="PositionName" msprop:design-time-name="ff482d1b-d99d-4d94-850d-9ec444ffcd2e">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="MonthlySalary" msprop:FriendlyName="MonthlySalary" msprop:DbColumnName="MonthlySalary" msprop:design-time-name="7b18c905-cf16-4d5f-982b-1ab42524b51d" type="xs:decimal" />
+                  <xs:element name="HourlyRate" msprop:FriendlyName="HourlyRate" msprop:DbColumnName="HourlyRate" msprop:design-time-name="18821886-200d-4f8c-ae55-38ae46307a74" type="xs:decimal" />
+                  <xs:element name="ExperienceBand" msprop:FriendlyName="ExperienceBand" msprop:DbColumnName="ExperienceBand" msprop:design-time-name="431fd386-f1ca-4701-9a0e-07fdb9a74db6">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ValidFrom" msprop:FriendlyName="ValidFrom" msprop:DbColumnName="ValidFrom" msprop:design-time-name="f3efacd9-708e-4c2e-ab23-b750132dc7b4" type="xs:dateTime" />
+                  <xs:element name="ValidTo" msprop:FriendlyName="ValidTo" msprop:DbColumnName="ValidTo" msprop:design-time-name="df0f788c-cf45-4279-8b0e-645416086c6b" type="xs:dateTime" />
+                  <xs:element name="IsCurrent" msprop:FriendlyName="IsCurrent" msprop:DbColumnName="IsCurrent" msprop:design-time-name="0b4426fe-fa6f-4466-92ce-9c71f21e237c" type="xs:boolean" />
+                  <xs:element name="VersionLabel" msdata:ReadOnly="true" msprop:DbColumnName="VersionLabel" msprop:IsLogical="True" msprop:ComputedColumnExpression="FullName + N' - ' + PositionName + N' (' + CONVERT(varchar(10), ValidFrom, 120) + N')'" msprop:design-time-name="a21ec341-469d-4898-9a5f-775c0434edde" msprop:Description="" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="266" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CurrentVersionName" msdata:ReadOnly="true" msprop:Description="" msprop:design-time-name="a41eff13-03df-4aa7-8f0e-df4b66ae09c2" msprop:IsLogical="True" msprop:DbColumnName="CurrentVersionName" msprop:ComputedColumnExpression="CASE WHEN IsCurrent = 1 THEN N'Поточна версія' ELSE N'Історична версія' END">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="16" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimInvoiceStatus" msprop:design-time-name="0b8a5679-ba8e-4692-9319-d27913855800" msprop:FriendlyName="DimInvoiceStatus" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="DimInvoiceStatus">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="InvoiceStatusKey" msprop:FriendlyName="InvoiceStatusKey" msprop:DbColumnName="InvoiceStatusKey" msprop:design-time-name="15a5f6fc-d89d-401f-9e7f-b5564764d057" type="xs:int" />
+                  <xs:element name="StatusCode" msprop:FriendlyName="StatusCode" msprop:DbColumnName="StatusCode" msprop:design-time-name="fe8f0449-daba-47ca-8f6d-c3f60fee6a4a">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="StatusName" msprop:FriendlyName="StatusName" msprop:DbColumnName="StatusName" msprop:design-time-name="6aba6ee1-93c2-4399-a012-687245566bf6">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="IsOpen" msprop:FriendlyName="IsOpen" msprop:DbColumnName="IsOpen" msprop:design-time-name="89c3d7f1-3faf-4117-8814-4d0fd1f0932a" type="xs:boolean" />
+                  <xs:element name="OpenName" msdata:ReadOnly="true" msprop:Description="" msprop:design-time-name="31fa1ca3-a077-40e2-9f3a-abbfa50a6052" msprop:IsLogical="True" msprop:DbColumnName="OpenName" msprop:ComputedColumnExpression="CASE WHEN IsOpen = 1 THEN N'Відкритий' ELSE N'Закритий' END">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="9" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimProject" msprop:design-time-name="452e8c66-ca2b-4352-a569-d6c6629a268c" msprop:FriendlyName="DimProject" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="DimProject">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ProjectKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="ProjectKey" msprop:DbColumnName="ProjectKey" msprop:design-time-name="a104885c-edf3-4515-bbe1-3d6fc6116e87" type="xs:int" />
+                  <xs:element name="ProjectID" msprop:FriendlyName="ProjectID" msprop:DbColumnName="ProjectID" msprop:design-time-name="7da03749-6c5c-47eb-b0c7-1b08e02ed363" type="xs:int" />
+                  <xs:element name="ProjectCode" msprop:FriendlyName="ProjectCode" msprop:DbColumnName="ProjectCode" msprop:design-time-name="56a99496-a89a-486e-844a-f4f38f7bbb0a">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ProjectName" msprop:FriendlyName="ProjectName" msprop:DbColumnName="ProjectName" msprop:design-time-name="aff32d71-2be7-40de-ab06-c792421056d2">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="250" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CategoryID" msprop:FriendlyName="CategoryID" msprop:DbColumnName="CategoryID" msprop:design-time-name="45c95f1c-0e9e-44a0-8b4f-cd70061747e8" type="xs:int" />
+                  <xs:element name="CategoryName" msprop:FriendlyName="CategoryName" msprop:DbColumnName="CategoryName" msprop:design-time-name="589033d7-cd6d-4a6f-bee2-b0dfa1a628d2">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ManagerID" msprop:FriendlyName="ManagerID" msprop:DbColumnName="ManagerID" msprop:design-time-name="5d6155f5-94f3-4478-85a0-938f6ba4d660" type="xs:int" />
+                  <xs:element name="ManagerName" msprop:FriendlyName="ManagerName" msprop:DbColumnName="ManagerName" msprop:design-time-name="1ed8edd0-b4cd-4246-9317-b5999945ebb9">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="150" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="StartDate" msprop:FriendlyName="StartDate" msprop:DbColumnName="StartDate" msprop:design-time-name="42dd2837-2077-463b-a0ab-a46e953e76fb" type="xs:dateTime" />
+                  <xs:element name="PlannedEndDate" msprop:FriendlyName="PlannedEndDate" msprop:DbColumnName="PlannedEndDate" msprop:design-time-name="64f2e22f-1d45-411f-a902-ef01a11c69c3" type="xs:dateTime" />
+                  <xs:element name="ActualEndDate" msprop:FriendlyName="ActualEndDate" msprop:DbColumnName="ActualEndDate" msprop:design-time-name="5b4e922d-782c-4154-8ff9-0ef3a78412da" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="PlannedDurationDays" msprop:FriendlyName="PlannedDurationDays" msprop:DbColumnName="PlannedDurationDays" msprop:design-time-name="3296e165-1d2e-4dca-9d66-a45e94b732d7" type="xs:int" />
+                  <xs:element name="ProjectStatus" msprop:FriendlyName="ProjectStatus" msprop:DbColumnName="ProjectStatus" msprop:design-time-name="ef7d61c5-c084-45dd-b052-5dcb59235688">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Priority" msprop:FriendlyName="Priority" msprop:DbColumnName="Priority" msprop:design-time-name="a66623dd-c770-445b-9106-47d971f49e0c" type="xs:unsignedByte" />
+                  <xs:element name="PriorityName" msprop:FriendlyName="PriorityName" msprop:DbColumnName="PriorityName" msprop:design-time-name="9c05aec9-521f-4a96-9d2b-293f0b8113bb">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="BudgetAmount" msprop:FriendlyName="BudgetAmount" msprop:DbColumnName="BudgetAmount" msprop:design-time-name="54c92fbd-4dce-492b-9d3b-a65e1fd59cb6" type="xs:decimal" />
+                  <xs:element name="LoadedAt" msprop:FriendlyName="LoadedAt" msprop:DbColumnName="LoadedAt" msprop:design-time-name="9fa8b7a8-ffa8-43c4-acd0-f936fbdbae0f" type="xs:dateTime" />
+                  <xs:element name="UpdatedAt" msprop:FriendlyName="UpdatedAt" msprop:DbColumnName="UpdatedAt" msprop:design-time-name="0bfbfe35-2e48-4c49-93ae-ebe4cce0aa5b" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="ProjectLabel" msdata:ReadOnly="true" msprop:DbColumnName="ProjectLabel" msprop:IsLogical="True" msprop:ComputedColumnExpression="ProjectCode + N' ' + ProjectName" msprop:design-time-name="03e4260a-b21b-49bf-83b0-93eae991fc73" msprop:Description="">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="271" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimWorkType" msprop:design-time-name="a794b84b-addf-41ab-8a40-bcc03e39f14e" msprop:FriendlyName="DimWorkType" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="DimWorkType">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="WorkTypeKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="WorkTypeKey" msprop:DbColumnName="WorkTypeKey" msprop:design-time-name="b380acd7-bef6-457e-939d-ede1783bc802" type="xs:int" />
+                  <xs:element name="WorkTypeID" msprop:FriendlyName="WorkTypeID" msprop:DbColumnName="WorkTypeID" msprop:design-time-name="f8b0708b-ca13-4e7e-b951-e89c09479a4f" type="xs:int" />
+                  <xs:element name="WorkTypeName" msprop:FriendlyName="WorkTypeName" msprop:DbColumnName="WorkTypeName" msprop:design-time-name="9f404a3f-1434-4bda-9ad7-df058a93e52a">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="IsBillable" msprop:FriendlyName="IsBillable" msprop:DbColumnName="IsBillable" msprop:design-time-name="ccd03d7a-a99b-4601-bfe0-f167f044d895" type="xs:boolean" />
+                  <xs:element name="BillableName" msdata:ReadOnly="true" msprop:Description="" msprop:design-time-name="dce226bd-c3bd-4184-8ca0-2b27ab08f5d6" msprop:IsLogical="True" msprop:DbColumnName="BillableName" msprop:ComputedColumnExpression="CASE WHEN IsBillable = 1 THEN N'Оплачувана' ELSE N'Неоплачувана' END">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="12" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FactInvoice" msprop:design-time-name="8d8b2a05-0420-4dc5-9f94-8313b9370677" msprop:FriendlyName="FactInvoice" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="FactInvoice">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="InvoiceID" msprop:FriendlyName="InvoiceID" msprop:DbColumnName="InvoiceID" msprop:design-time-name="2132e42f-fbc8-4028-a461-621845e67566" type="xs:int" />
+                  <xs:element name="InvoiceNumber" msprop:FriendlyName="InvoiceNumber" msprop:DbColumnName="InvoiceNumber" msprop:design-time-name="327f4b37-21cb-4f99-bdf7-26a8fd1de40e">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="IssueDateKey" msprop:FriendlyName="IssueDateKey" msprop:DbColumnName="IssueDateKey" msprop:design-time-name="258bc966-4223-4bc3-b2de-2305b24dcebf" type="xs:int" />
+                  <xs:element name="DueDateKey" msprop:FriendlyName="DueDateKey" msprop:DbColumnName="DueDateKey" msprop:design-time-name="c44e1f86-7284-4f41-af3c-044444b07939" type="xs:int" />
+                  <xs:element name="ProjectKey" msprop:FriendlyName="ProjectKey" msprop:DbColumnName="ProjectKey" msprop:design-time-name="d3d731d8-34c4-400b-8a78-96b8e5e3adf4" type="xs:int" />
+                  <xs:element name="CustomerKey" msprop:FriendlyName="CustomerKey" msprop:DbColumnName="CustomerKey" msprop:design-time-name="84565043-3956-42ef-981c-10af77eef3f1" type="xs:int" />
+                  <xs:element name="InvoiceStatusKey" msprop:FriendlyName="InvoiceStatusKey" msprop:DbColumnName="InvoiceStatusKey" msprop:design-time-name="61c8303d-2e6f-4789-b67d-ac0570cc9142" type="xs:int" />
+                  <xs:element name="Amount" msprop:FriendlyName="Amount" msprop:DbColumnName="Amount" msprop:design-time-name="8143496b-39ba-4c97-b73b-061ba236b103" type="xs:decimal" />
+                  <xs:element name="PaidAmount" msprop:FriendlyName="PaidAmount" msprop:DbColumnName="PaidAmount" msprop:design-time-name="3cf1d72d-31bf-4a1e-811f-f7225d638c2b" type="xs:decimal" />
+                  <xs:element name="DebtAmount" msprop:FriendlyName="DebtAmount" msprop:DbColumnName="DebtAmount" msprop:design-time-name="7e174d1b-ec7b-48eb-b551-8356fe1007cc" type="xs:decimal" />
+                  <xs:element name="ExecutionLogID" msprop:FriendlyName="ExecutionLogID" msprop:DbColumnName="ExecutionLogID" msprop:design-time-name="e6f57180-feb6-4984-85c5-8f106630596c" type="xs:int" minOccurs="0" />
+                  <xs:element name="IsPaidFlag" msdata:ReadOnly="true" msprop:DbColumnName="IsPaidFlag" msprop:IsLogical="True" msprop:ComputedColumnExpression="CASE WHEN InvoiceStatusKey = 3 THEN 1 ELSE 0 END" msprop:design-time-name="fb80477a-e6b3-4f2f-9836-7ca1c75724e2" msprop:Description="" type="xs:int" />
+                  <xs:element name="IsOverdueFlag" msdata:ReadOnly="true" msprop:DbColumnName="IsOverdueFlag" msprop:IsLogical="True" msprop:ComputedColumnExpression="CASE WHEN InvoiceStatusKey = 4 THEN 1 ELSE 0 END" msprop:design-time-name="339bec8d-8efe-497d-918b-4ec203dde673" msprop:Description="" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FactSalary" msprop:design-time-name="79ea0df0-73c7-4029-9cbc-4413738084ac" msprop:FriendlyName="FactSalary" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="FactSalary">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="SalaryID" msprop:FriendlyName="SalaryID" msprop:DbColumnName="SalaryID" msprop:design-time-name="2e50c527-f647-43ce-8f5d-5d5b8504c57c" type="xs:long" />
+                  <xs:element name="MonthDateKey" msprop:FriendlyName="MonthDateKey" msprop:DbColumnName="MonthDateKey" msprop:design-time-name="ca618d13-1fad-46fb-b9db-42f0607b1f49" type="xs:int" />
+                  <xs:element name="EmployeeKey" msprop:FriendlyName="EmployeeKey" msprop:DbColumnName="EmployeeKey" msprop:design-time-name="b189e477-dd83-4eee-87f1-cf7898715224" type="xs:int" />
+                  <xs:element name="BaseAmount" msprop:FriendlyName="BaseAmount" msprop:DbColumnName="BaseAmount" msprop:design-time-name="f489840a-debf-4a1b-8eeb-ffca3c9e6567" type="xs:decimal" />
+                  <xs:element name="BonusAmount" msprop:FriendlyName="BonusAmount" msprop:DbColumnName="BonusAmount" msprop:design-time-name="2e164f57-da4e-4eae-91d2-bbfa3cb680c9" type="xs:decimal" />
+                  <xs:element name="GrossAmount" msprop:FriendlyName="GrossAmount" msprop:DbColumnName="GrossAmount" msprop:design-time-name="170d4d67-badd-49b1-88b2-f2d672139c79" type="xs:decimal" />
+                  <xs:element name="TaxAmount" msprop:FriendlyName="TaxAmount" msprop:DbColumnName="TaxAmount" msprop:design-time-name="5c291115-28b4-4aed-9cde-5bc04585b6d1" type="xs:decimal" />
+                  <xs:element name="NetAmount" msprop:FriendlyName="NetAmount" msprop:DbColumnName="NetAmount" msprop:design-time-name="e2fcc8f9-1665-42cc-ab4b-f96f27fab764" type="xs:decimal" />
+                  <xs:element name="HoursWorked" msprop:FriendlyName="HoursWorked" msprop:DbColumnName="HoursWorked" msprop:design-time-name="f6e2d602-be58-4114-9cd1-84762578168b" type="xs:decimal" />
+                  <xs:element name="PaymentStatus" msprop:FriendlyName="PaymentStatus" msprop:DbColumnName="PaymentStatus" msprop:design-time-name="72b9d4f5-399c-41b2-95a5-99eb2fd08a1c">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ExecutionLogID" msprop:FriendlyName="ExecutionLogID" msprop:DbColumnName="ExecutionLogID" msprop:design-time-name="15f6aa19-5358-4272-bc8a-67ebb5f91877" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FactWorkReport" msprop:design-time-name="65470f81-1059-45a2-a2ec-b47543ba8077" msprop:FriendlyName="FactWorkReport" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="FactWorkReport">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ReportID" msprop:FriendlyName="ReportID" msprop:DbColumnName="ReportID" msprop:design-time-name="920f3a80-adab-40a9-9ef0-810d55dc9520" type="xs:long" />
+                  <xs:element name="DateKey" msprop:FriendlyName="DateKey" msprop:DbColumnName="DateKey" msprop:design-time-name="d0a53458-25aa-4cf8-b6be-19fa04430f1d" type="xs:int" />
+                  <xs:element name="ProjectKey" msprop:FriendlyName="ProjectKey" msprop:DbColumnName="ProjectKey" msprop:design-time-name="1febacec-c1dd-4b51-8bd9-d7dc60f64b65" type="xs:int" />
+                  <xs:element name="EmployeeKey" msprop:FriendlyName="EmployeeKey" msprop:DbColumnName="EmployeeKey" msprop:design-time-name="3477c7ff-cf6b-40cc-b19e-102ec81506f0" type="xs:int" />
+                  <xs:element name="WorkTypeKey" msprop:FriendlyName="WorkTypeKey" msprop:DbColumnName="WorkTypeKey" msprop:design-time-name="8484e865-3cc9-4880-8378-d8bd27b39692" type="xs:int" />
+                  <xs:element name="HoursWorked" msprop:FriendlyName="HoursWorked" msprop:DbColumnName="HoursWorked" msprop:design-time-name="7235e7fe-95a5-49b1-add2-2f405bf89bc1" type="xs:decimal" />
+                  <xs:element name="BillableHours" msprop:FriendlyName="BillableHours" msprop:DbColumnName="BillableHours" msprop:design-time-name="0e8fae6d-22cb-4912-8444-fa4103d175bb" type="xs:decimal" />
+                  <xs:element name="HourlyRate" msprop:FriendlyName="HourlyRate" msprop:DbColumnName="HourlyRate" msprop:design-time-name="68a06472-df8c-47fa-aedf-2876b04b90ff" type="xs:decimal" />
+                  <xs:element name="LineCost" msprop:FriendlyName="LineCost" msprop:DbColumnName="LineCost" msprop:design-time-name="14969542-cff0-46d7-8a43-9410b3c07ce8" type="xs:decimal" />
+                  <xs:element name="ApprovalStatus" msprop:FriendlyName="ApprovalStatus" msprop:DbColumnName="ApprovalStatus" msprop:design-time-name="30dad29c-69b3-4f3f-b17a-ba3a7f7c1d86">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ExecutionLogID" msprop:FriendlyName="ExecutionLogID" msprop:DbColumnName="ExecutionLogID" msprop:design-time-name="02882106-c0b8-4210-8515-3c217e416a25" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="qProjectFinancials" msprop:QueryBuilder="SpecificQueryBuilder" msprop:IsLogical="True" msprop:design-time-name="b449ff53-3a7b-4077-8a7a-d195b87e24e5" msprop:QueryDefinition="SELECT p.ProjectKey, p.BudgetAmount, ISNULL(w.LaborCost, 0) AS LaborCost, ISNULL(w.LaborHours, 0) AS LaborHours, ISNULL(i.Invoiced, 0) AS InvoicedAmount, ISNULL(i.Paid, 0) AS PaidAmount&#xD;&#xA;FROM     { oj { oj dbo.DimProject p LEFT OUTER JOIN&#xD;&#xA;                      (SELECT ProjectKey, SUM(LineCost) AS LaborCost, SUM(HoursWorked) AS LaborHours&#xD;&#xA;                       FROM      dbo.FactWorkReport&#xD;&#xA;                       WHERE   (ApprovalStatus = 'Approved')&#xD;&#xA;                       GROUP BY ProjectKey) w ON w.ProjectKey = p.ProjectKey } LEFT OUTER JOIN&#xD;&#xA;                      (SELECT ProjectKey, SUM(Amount) AS Invoiced, SUM(PaidAmount) AS Paid&#xD;&#xA;                       FROM      dbo.FactInvoice&#xD;&#xA;                       WHERE   (InvoiceStatusKey &lt;&gt; 5)&#xD;&#xA;                       GROUP BY ProjectKey) i ON i.ProjectKey = p.ProjectKey }" msprop:FriendlyName="qProjectFinancials" msprop:TableType="View" msprop:DbTableName="qProjectFinancials" msprop:Description="">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ProjectKey" msdata:ReadOnly="true" msprop:FriendlyName="ProjectKey" msprop:DbColumnName="ProjectKey" msprop:design-time-name="a36b5f6e-26ae-425b-925b-34289f5256ca" type="xs:int" />
+                  <xs:element name="BudgetAmount" msprop:FriendlyName="BudgetAmount" msprop:DbColumnName="BudgetAmount" msprop:design-time-name="40773f84-f6ca-40c2-87c3-61bab1208d74" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="LaborCost" msdata:ReadOnly="true" msprop:FriendlyName="LaborCost" msprop:DbColumnName="LaborCost" msprop:design-time-name="6ea71cd9-5416-4e1a-bcee-73f478a6f04e" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="LaborHours" msdata:ReadOnly="true" msprop:FriendlyName="LaborHours" msprop:DbColumnName="LaborHours" msprop:design-time-name="fae6e8c8-0ce7-4cc9-a0f6-834a287873d6" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="InvoicedAmount" msdata:ReadOnly="true" msprop:FriendlyName="InvoicedAmount" msprop:DbColumnName="InvoicedAmount" msprop:design-time-name="19659565-7e8c-429e-9745-262055827c21" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="PaidAmount" msdata:ReadOnly="true" msprop:FriendlyName="PaidAmount" msprop:DbColumnName="PaidAmount" msprop:design-time-name="a767d230-0f7d-4b12-a2ae-15cdef4fc18e" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimCustomer" />
+          <xs:field xpath="CustomerKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimDate_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimDate" />
+          <xs:field xpath="DateKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimEmployee_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimEmployee" />
+          <xs:field xpath="EmployeeKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimInvoiceStatus_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimInvoiceStatus" />
+          <xs:field xpath="InvoiceStatusKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimProject_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimProject" />
+          <xs:field xpath="ProjectKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimWorkType_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimWorkType" />
+          <xs:field xpath="WorkTypeKey" />
+        </xs:unique>
+        <xs:unique name="dbo_FactInvoice_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FactInvoice" />
+          <xs:field xpath="InvoiceID" />
+        </xs:unique>
+        <xs:unique name="dbo_FactSalary_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FactSalary" />
+          <xs:field xpath="SalaryID" />
+        </xs:unique>
+        <xs:unique name="dbo_FactWorkReport_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FactWorkReport" />
+          <xs:field xpath="ReportID" />
+        </xs:unique>
+        <xs:unique name="qProjectFinancials_Constraint1" msdata:ConstraintName="Constraint1" msprop:IsLogical="True" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//qProjectFinancials" />
+          <xs:field xpath="ProjectKey" />
+        </xs:unique>
+        <xs:keyref name="FK_FWR_Employee" refer="dbo_DimEmployee_Constraint1">
+          <xs:selector xpath=".//dbo_FactWorkReport" />
+          <xs:field xpath="EmployeeKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FWR_WorkType" refer="dbo_DimWorkType_Constraint1">
+          <xs:selector xpath=".//dbo_FactWorkReport" />
+          <xs:field xpath="WorkTypeKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FWR_Date" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactWorkReport" />
+          <xs:field xpath="DateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FWR_Project" refer="dbo_DimProject_Constraint1">
+          <xs:selector xpath=".//dbo_FactWorkReport" />
+          <xs:field xpath="ProjectKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FS_Month" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactSalary" />
+          <xs:field xpath="MonthDateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FS_Employee" refer="dbo_DimEmployee_Constraint1">
+          <xs:selector xpath=".//dbo_FactSalary" />
+          <xs:field xpath="EmployeeKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FI_DueDate" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactInvoice" />
+          <xs:field xpath="DueDateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FI_Project" refer="dbo_DimProject_Constraint1">
+          <xs:selector xpath=".//dbo_FactInvoice" />
+          <xs:field xpath="ProjectKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FI_Status" refer="dbo_DimInvoiceStatus_Constraint1">
+          <xs:selector xpath=".//dbo_FactInvoice" />
+          <xs:field xpath="InvoiceStatusKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FI_IssueDate" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactInvoice" />
+          <xs:field xpath="IssueDateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FI_Customer" refer="Constraint1">
+          <xs:selector xpath=".//dbo_FactInvoice" />
+          <xs:field xpath="CustomerKey" />
+        </xs:keyref>
+      </xs:element>
+      <xs:annotation>
+        <xs:appinfo>
+          <msdata:Relationship name="qProjectFinancials-DimProject" msdata:parent="dbo_DimProject" msdata:child="qProjectFinancials" msdata:parentkey="ProjectKey" msdata:childkey="ProjectKey" msprop:Description="" msprop:IsLogical="True" />
+        </xs:appinfo>
+      </xs:annotation>
+    </xs:schema>
+    <ProjectsDW xmlns="" />
+  </Schema>
+</DataSourceView>

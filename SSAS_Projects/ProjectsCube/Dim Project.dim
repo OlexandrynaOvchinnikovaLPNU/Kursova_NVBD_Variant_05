@@ -1,0 +1,369 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="ea1baa9a-579a-4c2f-900b-8636ccf76e97" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Project</ID>
+  <Name>Project</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2816" scrolltop="-3786" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="9673" y="12573" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimProject" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="4001" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000a10f000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimProject" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2816</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-3786</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="115">
+            <Shape Id="Project Key" Expanded="false">
+              <Attributes>
+                <Attribute Id="Project Key" />
+                <Attribute Id="Budget Amount" />
+                <Attribute Id="Priority" />
+                <Attribute Id="Start Date" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="Project Status" Expanded="false">
+              <Attributes>
+                <Attribute Id="Project Status" />
+              </Attributes>
+              <Position x="168" y="20" />
+            </Shape>
+            <Shape Id="Manager ID" Expanded="false">
+              <Attributes>
+                <Attribute Id="Manager ID" />
+              </Attributes>
+              <Position x="168" y="69" />
+            </Shape>
+            <Shape Id="Category ID" Expanded="false">
+              <Attributes>
+                <Attribute Id="Category ID" />
+              </Attributes>
+              <Position x="168" y="118" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="2cc7ab28-51f6-430a-880b-be2ecc11cbf7">
+    <DataSourceViewID>ProjectsDW</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="e367bf6f-a9a9-4cc4-aa11-31cfb740ebb8">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="9f9ce78b-cd68-4b31-8c18-57fa850b1b7c">
+      <ID>Project Key</ID>
+      <Name>Project</Name>
+      <Usage>Key</Usage>
+      <EstimatedCount>5500</EstimatedCount>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="7fc9877b-7f11-4208-8e9d-b64de70e5bde">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c229e74f-2d08-48d1-9cd7-34f9342a5680">
+            <TableID>dbo_DimProject</TableID>
+            <ColumnID>ProjectKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="1d0757f2-14ee-4b23-9807-47dffa872594">
+        <DataType>WChar</DataType>
+        <DataSize>271</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="d438e0db-24e0-43c0-a41f-ec344f840daa">
+          <TableID>dbo_DimProject</TableID>
+          <ColumnID>ProjectLabel</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="af1d9e67-e369-47db-9815-31057507760e">
+          <AttributeID>Category ID</AttributeID>
+          <Name>Category</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="2807f752-9eb2-41b6-ba63-e7c791c9f7cf">
+          <AttributeID>Manager ID</AttributeID>
+          <Name>Manager</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c17e14f7-e4aa-4427-a60c-d5605adbb8b2">
+          <AttributeID>Start Date</AttributeID>
+          <Name>StartDate</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="627b2c95-9020-4c37-a164-76d7bb39a385">
+          <AttributeID>Project Status</AttributeID>
+          <Name>Status</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="6e2df10c-f0c9-4976-8a64-3dc900f01f3e">
+          <AttributeID>Priority</AttributeID>
+          <Name>Priority</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="6739d4e8-0dbc-4c3e-b586-c6f950bf6f43">
+          <AttributeID>Budget Amount</AttributeID>
+          <Name>Budget</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="79671a32-0adb-4cdc-8114-feca257dbb73">
+      <ID>Category ID</ID>
+      <Name>Category</Name>
+      <EstimatedCount>10</EstimatedCount>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="49414ba5-65b6-4b14-b1c6-d4a70956346d">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8cc3d431-d01d-48f3-84bb-2dcb9e999f4d">
+            <TableID>dbo_DimProject</TableID>
+            <ColumnID>CategoryID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="57aee63a-efa2-4562-804e-2d1cc2805d91">
+        <DataType>WChar</DataType>
+        <DataSize>100</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="2ab8fa4e-53e6-4668-b376-c8432898177b">
+          <TableID>dbo_DimProject</TableID>
+          <ColumnID>CategoryName</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a51c7058-ddea-4c62-9f41-50d6959db60a">
+      <ID>Manager ID</ID>
+      <Name>Manager</Name>
+      <EstimatedCount>42</EstimatedCount>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="127552fa-1ba3-4ae2-a971-c14de53eb579">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7202b1b5-c707-4baa-897a-0aaee0652323">
+            <TableID>dbo_DimProject</TableID>
+            <ColumnID>ManagerID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="26162978-4b52-4915-8910-395e3960b410">
+        <DataType>WChar</DataType>
+        <DataSize>150</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="6db1af24-be56-4a0e-9721-190490707025">
+          <TableID>dbo_DimProject</TableID>
+          <ColumnID>ManagerName</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="812aa9e3-182f-4522-aec9-8892e20530e4">
+      <ID>Start Date</ID>
+      <Name>StartDate</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="7f921dc2-49bf-4a48-a5ff-ea3a0aa24f9f">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4190cba2-1198-444e-a78d-a7c9a8d4c079">
+            <TableID>dbo_DimProject</TableID>
+            <ColumnID>StartDate</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="7e2eed2b-6a21-485c-a8f9-320339867c33">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="7ff14778-8c2e-45c4-b3ae-da4cf9a42e51">
+          <TableID>dbo_DimProject</TableID>
+          <ColumnID>StartDate</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyEnabled>false</AttributeHierarchyEnabled>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="7ef4ccff-91ce-4b46-91df-2705722b6550">
+      <ID>Project Status</ID>
+      <Name>Status</Name>
+      <EstimatedCount>5</EstimatedCount>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2aaa3805-20ce-4e52-9e10-402deaad26eb">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="aa59100c-d2a8-41ae-b61b-1dada0cf8e15">
+            <TableID>dbo_DimProject</TableID>
+            <ColumnID>ProjectStatus</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="00cc4ae0-7b71-4b85-87d3-e7dfc274e0fd">
+        <DataType>WChar</DataType>
+        <DataSize>20</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="e7b50286-b96f-44c0-9b11-57302ebae3ab">
+          <TableID>dbo_DimProject</TableID>
+          <ColumnID>ProjectStatus</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="aaa06035-d524-413a-bd7a-ed24436c35ea">
+      <ID>Priority</ID>
+      <Name>Priority</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="185293b4-473c-4b97-8b34-f3f1f5177b2b">
+          <DataType>UnsignedTinyInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7c823855-f46a-49e0-bb96-c404b64f88fc">
+            <TableID>dbo_DimProject</TableID>
+            <ColumnID>Priority</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="3b6dac97-699d-40d7-8031-c32f48ed4b73">
+        <DataType>WChar</DataType>
+        <DataSize>30</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="943719c1-9039-4e69-a332-d5108220e771">
+          <TableID>dbo_DimProject</TableID>
+          <ColumnID>PriorityName</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="21ece123-dd4c-4c97-8f15-2540817be509">
+      <ID>Budget Amount</ID>
+      <Name>Budget</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fb63a43e-9e58-4c4b-8d8f-e71f16b9d05e">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a4bca716-e962-4ace-a4c8-25a025f67c0d">
+            <TableID>dbo_DimProject</TableID>
+            <ColumnID>BudgetAmount</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="87377415-a930-4b47-8279-f8694ba8c7cf">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="1c73bb19-0be3-46eb-bc73-5d9963ad2139">
+          <TableID>dbo_DimProject</TableID>
+          <ColumnID>BudgetAmount</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyEnabled>false</AttributeHierarchyEnabled>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="77e86f42-d12b-43c6-b4cc-dc790e2b022f">
+      <ID>Hierarchy</ID>
+      <Name>By Category</Name>
+      <Levels>
+        <Level dwd:design-time-name="c84d13bd-c1cd-4fe1-aace-7f1e0fa33989">
+          <ID>Category</ID>
+          <Name>Category</Name>
+          <SourceAttributeID>Category ID</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="01e1b99e-d6af-480e-9941-ebab6f46f20e">
+          <ID>Project</ID>
+          <Name>Project</Name>
+          <SourceAttributeID>Project Key</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+    <Hierarchy dwd:design-time-name="057db44a-b102-4d28-8e68-64d6235719f1">
+      <ID>Hierarchy 1</ID>
+      <Name>By Manager</Name>
+      <Levels>
+        <Level dwd:design-time-name="e1881ea7-abba-4d30-b5a4-8eb9cbb161ff">
+          <ID>Manager</ID>
+          <Name>Manager</Name>
+          <SourceAttributeID>Manager ID</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="8d3817f2-04ad-40b6-a9c0-de60fe2dc1dc">
+          <ID>Project</ID>
+          <Name>Project</Name>
+          <SourceAttributeID>Project Key</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+    <Hierarchy dwd:design-time-name="3843a6ed-3580-46a6-8bcb-3c11d4014f4c">
+      <ID>Hierarchy 2</ID>
+      <Name>By Status</Name>
+      <Levels>
+        <Level dwd:design-time-name="ba22e57a-c79b-48b2-ae85-ca663508cd11">
+          <ID>Status</ID>
+          <Name>Status</Name>
+          <SourceAttributeID>Project Status</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="be68bf4c-9b06-46f7-8249-d05141cdf3b2">
+          <ID>Project</ID>
+          <Name>Project</Name>
+          <SourceAttributeID>Project Key</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

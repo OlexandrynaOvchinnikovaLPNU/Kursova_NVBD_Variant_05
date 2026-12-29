@@ -1,0 +1,439 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="2a94de59-54cc-431a-b8b0-1e77f20e042b" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>VersionLabel</ID>
+  <Name>Employee</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2477" scrolltop="-3786" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="9673" y="13864" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimEmployee" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="4678" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00004612000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimEmployee" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2477</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-3786</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="179">
+            <Shape Id="Employee Key" Expanded="false">
+              <Attributes>
+                <Attribute Id="Employee Key" />
+                <Attribute Id="Age Group" />
+                <Attribute Id="Experience Band" />
+                <Attribute Id="Hourly Rate" />
+                <Attribute Id="Monthly Salary" />
+                <Attribute Id="Valid From" />
+                <Attribute Id="Valid To" />
+                <Attribute Id="Is Current" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="Position ID" Expanded="false">
+              <Attributes>
+                <Attribute Id="Position ID" />
+              </Attributes>
+              <Position x="248" y="20" />
+            </Shape>
+            <Shape Id="Employee ID" Expanded="false">
+              <Attributes>
+                <Attribute Id="Employee ID" />
+              </Attributes>
+              <Position x="248" y="69" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="df156271-3941-4683-9afa-d724a7013d75">
+    <DataSourceViewID>ProjectsDW</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="c351d2da-6a20-4d03-9710-0d9782122c83">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="24208427-9c5d-4888-9a06-50f887b0b588">
+      <ID>Employee Key</ID>
+      <Name>Employee Version</Name>
+      <Usage>Key</Usage>
+      <EstimatedCount>735</EstimatedCount>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3db20fa5-c4cc-4f01-ba8f-774b83689062">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2daca944-6418-444b-96f1-4b162475e291">
+            <TableID>dbo_DimEmployee</TableID>
+            <ColumnID>EmployeeKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="96c0da43-c077-4b89-b845-242613ef002e">
+        <DataType>WChar</DataType>
+        <DataSize>266</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="56b427ac-965f-40a3-8144-8199a645e821">
+          <TableID>dbo_DimEmployee</TableID>
+          <ColumnID>VersionLabel</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="23fafb5f-26c7-426b-aad4-4531bb68c4c6">
+          <AttributeID>Employee ID</AttributeID>
+          <Name>Employee</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="902e584a-436b-4d79-bbc6-872e28e3ae87">
+          <AttributeID>Age Group</AttributeID>
+          <Name>AgeGroup</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e7924d2a-1ed0-436c-9e70-461ab17d56d9">
+          <AttributeID>Position ID</AttributeID>
+          <Name>Position</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="2caf61aa-3cf1-450a-950e-4847e9be95f0">
+          <AttributeID>Monthly Salary</AttributeID>
+          <Name>MonthlySalary</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="dd119860-9b80-4478-9f2e-ae710c368a07">
+          <AttributeID>Hourly Rate</AttributeID>
+          <Name>HourlyRate</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="3fd83f93-819e-4f75-9c36-1b2f45ae82ec">
+          <AttributeID>Experience Band</AttributeID>
+          <Name>ExperienceBand</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="297dedcb-da0e-4eed-8849-0aec2bb3c125">
+          <AttributeID>Valid From</AttributeID>
+          <Name>ValidFrom</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="9723da5b-d9e6-4f80-b494-2af086d9d18d">
+          <AttributeID>Valid To</AttributeID>
+          <Name>ValidTo</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="7da392e7-4714-4173-b960-91eb8e6f521d">
+          <AttributeID>Is Current</AttributeID>
+          <Name>Version Status</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3f34c794-8e5a-499a-9c40-ed1c0fc2827c">
+      <ID>Employee ID</ID>
+      <Name>Employee</Name>
+      <Type>ScdOriginalID</Type>
+      <EstimatedCount>600</EstimatedCount>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="78084870-45c5-423c-85ea-a46643654eab">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d702dcb6-1220-453b-98a6-7ee8b7c54eff">
+            <TableID>dbo_DimEmployee</TableID>
+            <ColumnID>EmployeeID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="11876573-7549-45ea-af9c-a7984fc437da">
+        <DataType>WChar</DataType>
+        <DataSize>150</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="bfbc9929-179d-4e44-b475-21bae948a2bf">
+          <TableID>dbo_DimEmployee</TableID>
+          <ColumnID>FullName</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="7b7a0e6e-b0c4-4e0a-aa29-5e5a166f1aec">
+      <ID>Age Group</ID>
+      <Name>AgeGroup</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="73bdfb0e-c6e2-4ac9-ab3b-034e2b5cf8f7">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e0658fab-1286-4b22-a9de-17047343f08b">
+            <TableID>dbo_DimEmployee</TableID>
+            <ColumnID>AgeGroup</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="abc8f648-7df2-4605-a61b-0501ea42c3b3">
+        <DataType>WChar</DataType>
+        <DataSize>20</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="372cb223-cb76-459a-9930-1e418cec91eb">
+          <TableID>dbo_DimEmployee</TableID>
+          <ColumnID>AgeGroup</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="1ef05707-23ba-4bd4-9399-378407744e8c">
+      <ID>Position ID</ID>
+      <Name>Position</Name>
+      <EstimatedCount>10</EstimatedCount>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="56a660f8-517d-4944-9583-f89fbc7783dd">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="84976512-294b-4b3d-89ee-69713c22a91b">
+            <TableID>dbo_DimEmployee</TableID>
+            <ColumnID>PositionID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="115fd3f5-70d5-4ac3-8794-28f9edb4b7df">
+        <DataType>WChar</DataType>
+        <DataSize>100</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="38bee895-ff73-4c16-915e-9b252b31235a">
+          <TableID>dbo_DimEmployee</TableID>
+          <ColumnID>PositionName</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="4dd6f19b-b0bc-4924-a63a-698253ac6ce1">
+      <ID>Monthly Salary</ID>
+      <Name>MonthlySalary</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6b3b2337-f2bf-479f-8fa7-0ee9346ff095">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4e2df5bb-4f24-4aaa-a1f9-de5563e6af80">
+            <TableID>dbo_DimEmployee</TableID>
+            <ColumnID>MonthlySalary</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="ad1573e1-bd68-4fca-b265-b8aa7d23d3fe">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="144d3a06-601f-442a-bf8f-aedb0d771090">
+          <TableID>dbo_DimEmployee</TableID>
+          <ColumnID>MonthlySalary</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyEnabled>false</AttributeHierarchyEnabled>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="67e565ef-5c05-43d8-b11c-060ef5c83cb7">
+      <ID>Hourly Rate</ID>
+      <Name>HourlyRate</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="46ad93cc-2475-41ae-827f-df2c5d7bddf0">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="72fe4e5d-4fcf-4dae-8f74-e39c526a7fe5">
+            <TableID>dbo_DimEmployee</TableID>
+            <ColumnID>HourlyRate</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="094535be-c178-43d7-97bc-6ec69f7cffea">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="7652120e-0d1f-42ef-a91e-9aba8ec5ab54">
+          <TableID>dbo_DimEmployee</TableID>
+          <ColumnID>HourlyRate</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyEnabled>false</AttributeHierarchyEnabled>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="db5df148-d7a7-4e90-9b95-ebd4180ea72b">
+      <ID>Experience Band</ID>
+      <Name>ExperienceBand</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="82b4aadb-8626-4414-b4b9-1004fe362d0a">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1496c7dc-c1de-4e09-8384-ff4a9cef3503">
+            <TableID>dbo_DimEmployee</TableID>
+            <ColumnID>ExperienceBand</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="509afb22-fba8-402b-9283-6ca24a2091e2">
+        <DataType>WChar</DataType>
+        <DataSize>20</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="84d340cf-91ec-4909-95f9-106d7e1ea18c">
+          <TableID>dbo_DimEmployee</TableID>
+          <ColumnID>ExperienceBand</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="12a977a2-ef9e-4e30-8b10-a7b0db520f16">
+      <ID>Valid From</ID>
+      <Name>ValidFrom</Name>
+      <Type>ScdStartDate</Type>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2275336f-47fe-4f5c-8283-d76f466c73df">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f0089b54-7281-47a3-80a0-c3207832f89a">
+            <TableID>dbo_DimEmployee</TableID>
+            <ColumnID>ValidFrom</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="61a9c3a6-7c1c-4cce-873d-ed73f84419bd">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="52509d2e-55c9-49e0-8f01-82e1884c4362">
+          <TableID>dbo_DimEmployee</TableID>
+          <ColumnID>ValidFrom</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyEnabled>false</AttributeHierarchyEnabled>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="90211390-6a0f-4000-ba75-6f267b4ae494">
+      <ID>Valid To</ID>
+      <Name>ValidTo</Name>
+      <Type>ScdEndDate</Type>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="668f3ec6-1b9d-461f-964c-a1fb4d95afb7">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="165dd187-14f2-4620-98dc-9532baf9662d">
+            <TableID>dbo_DimEmployee</TableID>
+            <ColumnID>ValidTo</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="0917e15e-0bbe-47b1-9e5d-69d6a320c968">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="dab1cda7-42f5-4eff-ad5f-90ed3a2145f5">
+          <TableID>dbo_DimEmployee</TableID>
+          <ColumnID>ValidTo</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyEnabled>false</AttributeHierarchyEnabled>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="dbc6bdc6-23ee-474b-9ff6-8b76e7689303">
+      <ID>Is Current</ID>
+      <Name>Version Status</Name>
+      <Type>ScdStatus</Type>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d295f4df-e115-4b48-816f-39da3217346e">
+          <DataType>Boolean</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="77d56c5d-9eb7-4a73-bc55-07240d211fd7">
+            <TableID>dbo_DimEmployee</TableID>
+            <ColumnID>IsCurrent</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="b1ffd6c3-ef1e-490c-ab3c-422f2adcbaee">
+        <DataType>WChar</DataType>
+        <DataSize>16</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="4f99686e-f1d1-4f6e-b99f-8535d757cc8f">
+          <TableID>dbo_DimEmployee</TableID>
+          <ColumnID>CurrentVersionName</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="0e9ac8d0-3e93-42f3-8920-c3d65ee7c32a">
+      <ID>Hierarchy</ID>
+      <Name>By Position</Name>
+      <Levels>
+        <Level dwd:design-time-name="95106360-6c5e-4dbf-bdc6-ae5c58ddc6bb">
+          <ID>Position</ID>
+          <Name>Position</Name>
+          <SourceAttributeID>Position ID</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="7e67af3b-cd29-4a97-b0cc-0c7a2b978bad">
+          <ID>Employee Version</ID>
+          <Name>Employee Version</Name>
+          <SourceAttributeID>Employee Key</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+    <Hierarchy dwd:design-time-name="c0856662-d99b-4042-b567-1d9bf5b279af">
+      <ID>Hierarchy 1</ID>
+      <Name>By Person</Name>
+      <Levels>
+        <Level dwd:design-time-name="af8d8847-1baa-4a8d-a3f6-7e0915672f3a">
+          <ID>Employee</ID>
+          <Name>Employee</Name>
+          <SourceAttributeID>Employee ID</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="0a9613c4-8264-4e0e-b5c2-bf7c420cd895">
+          <ID>Employee Version</ID>
+          <Name>Employee Version</Name>
+          <SourceAttributeID>Employee Key</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
