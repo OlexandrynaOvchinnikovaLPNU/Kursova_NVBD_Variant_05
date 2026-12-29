@@ -26,11 +26,13 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">EVA-02</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAce9kd2vReE+gOnLHSwhH8gAAAAACAAAAAAAQZgAAAAEAACAAAAAZAyBXQWW/jo3QM8fo0j6Byn7vL9tD2ZKXzhQTV0wLlwAAAAAOgAAAAAIAACAAAAApNCxDkNSKpMoZ6QPuFRJ4lgsFXq2GqarXXDHUT40x/JAAAADYv55uZUtcO5ld47KP6ZHVHQlbViwxTsRHzjQkdfy6Eq2/AMlWG+JiHmxN8zzesiCsO/K2e01rvc35VqQO31Vwzx0Q6Bq50A8mMS5XmKcn0yFC1GGLkEGMmIcbbnWVZfDWk1vErOL6oHva5V98fZ24iKjMQAqpvH8VIfEuKpAnVlU+MAfIlAZHeEikIjE/wC9AAAAAlTdQnaZSfGAZ+CpgGD/3TQSv+62dZifcSO+Bj2twBDToqd8UNJS/aVnem97ZW6weDFOaOUhb82YugXhWeUoeaQ==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAce9kd2vReE+gOnLHSwhH8gAAAAACAAAAAAAQZgAAAAEAACAAAAA0VRu32A28HgfJSZYdUPuBFzx6kPbTzoSxX+aisyjEsAAAAAAOgAAAAAIAACAAAABAojWLtMMDzI7mBu26rISHfqLYlbfqW7ADuo3HgJDv/5AAAACzO6XXsyuF5IqDqLlYimWmUMMo+bKu0WMF8jqN90c/4nmszUUelqqn3hU4Z1VteC2QN5fQpn+GAfxdUyfeXjLef26Iey0KvnGQkUL7QgI5wZr2/yTzuqkq2SL90LYml3sBUjmMb+lOzhFnTPnK1w9qbEjDlkxThLdUQKm5AR4J+Yek+i8QbkN2SV0E+wN58G5AAAAA+76nXGL/7+M43fvmJx7bfATsgZx/RGU5nnvj5j8qBO13/xnsg89oiPppqDss/zk6ehRyxar/oma3oNfYqjSTaQ==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
-          <SSIS:Package SSIS:Name="Package.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="01_Load_Dimensions.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="02_Load_Facts.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="00_Master_ETL.dtsx" SSIS:EntryPoint="1" />
         </SSIS:Packages>
         <SSIS:ConnectionManagers>
           <SSIS:ConnectionManager SSIS:Name="OLTP.conmgr" />
@@ -338,16 +340,50 @@
             </SSIS:Parameter>
           </SSIS:ProjectConnectionParameters>
           <SSIS:PackageInfo>
-            <SSIS:PackageMetaData SSIS:Name="Package.dtsx">
+            <SSIS:PackageMetaData SSIS:Name="01_Load_Dimensions.dtsx">
               <SSIS:Properties>
-                <SSIS:Property SSIS:Name="ID">{F12986AC-AD23-4478-907B-2B359B637FE1}</SSIS:Property>
-                <SSIS:Property SSIS:Name="Name">Package</SSIS:Property>
+                <SSIS:Property SSIS:Name="ID">{463E44A7-C087-47C6-A42C-48A5F66D6E73}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">01_Load_Dimensions</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">19</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{3978940C-55B8-4CEF-9FF7-CABDD3B075DF}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{909A6FC8-DA62-4BD4-836C-FAE27F5BC0BC}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="02_Load_Facts.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{02941BD0-3FCE-4AF2-BF4B-2049816D24B7}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">02_Load_Facts</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">32</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{C3308615-3864-44DB-9790-6453BDE91A85}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="00_Master_ETL.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{A0913C06-1F9E-480E-8993-F51D1DB2B8E1}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">00_Master_ETL</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{D062D83A-0AE8-4C56-9949-A274C7C5E225}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -378,7 +414,13 @@
         <LinkedAzureSSISIR />
         <LinkedAzureStorage />
         <RemoteExecutionFolder />
-        <ParameterConfigurationValues />
+        <ParameterConfigurationValues>
+          <ConfigurationSetting>
+            <Id>LastModifiedTime</Id>
+            <Name>LastModifiedTime</Name>
+            <Value xsi:type="xsd:dateTime">2026-11-08T20:41:27.0560304Z</Value>
+          </ConfigurationSetting>
+        </ParameterConfigurationValues>
       </Options>
     </Configuration>
   </Configurations>

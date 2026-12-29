@@ -1,0 +1,128 @@
+CALCULATE;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Labor Cost YTD]
+ AS IIF([Date].[Calendar].CurrentMember.Level.Ordinal = 0,
+        [Measures].[Labor Cost],
+        Sum(YTD([Date].[Calendar].CurrentMember), [Measures].[Labor Cost])),
+ FORMAT_STRING = "#,##0", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Time Intelligence', ASSOCIATED_MEASURE_GROUP = 'Work Reports';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Labor Cost PY]
+ AS IIF([Date].[Calendar].CurrentMember.Level.Ordinal = 0, NULL,
+        ([Measures].[Labor Cost],
+         ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember))),
+ FORMAT_STRING = "#,##0", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Time Intelligence', ASSOCIATED_MEASURE_GROUP = 'Work Reports';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Labor Cost YoY %]
+ AS IIF(IsEmpty([Measures].[Labor Cost PY]) OR [Measures].[Labor Cost PY] = 0, NULL,
+        ([Measures].[Labor Cost] - [Measures].[Labor Cost PY]) / [Measures].[Labor Cost PY]),
+ FORMAT_STRING = "0.0%", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Time Intelligence', ASSOCIATED_MEASURE_GROUP = 'Work Reports';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Labor Cost MoM %]
+ AS IIF([Date].[Calendar].CurrentMember.Level.Name <> "Month", NULL,
+        IIF(IsEmpty(([Measures].[Labor Cost], [Date].[Calendar].CurrentMember.Lag(1)))
+            OR ([Measures].[Labor Cost], [Date].[Calendar].CurrentMember.Lag(1)) = 0, NULL,
+            ([Measures].[Labor Cost] - ([Measures].[Labor Cost], [Date].[Calendar].CurrentMember.Lag(1)))
+            / ([Measures].[Labor Cost], [Date].[Calendar].CurrentMember.Lag(1)))),
+ FORMAT_STRING = "0.0%", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Time Intelligence', ASSOCIATED_MEASURE_GROUP = 'Work Reports';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Labor Cost % of Total]
+ AS IIF(([Measures].[Labor Cost], Root([Project])) = 0, NULL,
+        [Measures].[Labor Cost] / ([Measures].[Labor Cost], Root([Project]))),
+ FORMAT_STRING = "0.00%", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Ratios', ASSOCIATED_MEASURE_GROUP = 'Work Reports';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Average Hours Per Report]
+ AS IIF([Measures].[Reports Count] = 0, NULL, [Measures].[Hours Worked] / [Measures].[Reports Count]),
+ FORMAT_STRING = "0.00", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Averages', ASSOCIATED_MEASURE_GROUP = 'Work Reports';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Average Net Pay]
+ AS IIF([Measures].[Salary Records] = 0, NULL, [Measures].[Net Pay] / [Measures].[Salary Records]),
+ FORMAT_STRING = "#,##0", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Averages', ASSOCIATED_MEASURE_GROUP = 'Salaries';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Weighted Avg Hourly Cost]
+ AS IIF([Measures].[Hours Worked] = 0, NULL, [Measures].[Labor Cost] / [Measures].[Hours Worked]),
+ FORMAT_STRING = "#,##0.00", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Averages', ASSOCIATED_MEASURE_GROUP = 'Work Reports';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Billable %]
+ AS IIF([Measures].[Hours Worked] = 0, NULL, [Measures].[Billable Hours] / [Measures].[Hours Worked]),
+ FORMAT_STRING = "0.0%", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Business Metrics', ASSOCIATED_MEASURE_GROUP = 'Work Reports';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Net Invoiced Amount]
+ AS [Measures].[Paid Amount] + [Measures].[Debt Amount],
+ FORMAT_STRING = "#,##0", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Business Metrics', ASSOCIATED_MEASURE_GROUP = 'Invoices';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Collection Rate]
+ AS IIF([Measures].[Net Invoiced Amount] = 0, NULL, [Measures].[Paid Amount] / [Measures].[Net Invoiced Amount]),
+ FORMAT_STRING = "0.0%", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Business Metrics', ASSOCIATED_MEASURE_GROUP = 'Invoices';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Overdue Invoice Share]
+ AS IIF([Measures].[Invoices Count] = 0, NULL, [Measures].[Overdue Invoices] / [Measures].[Invoices Count]),
+ FORMAT_STRING = "0.0%", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Business Metrics', ASSOCIATED_MEASURE_GROUP = 'Invoices';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Gross Margin]
+ AS IIF(IsEmpty([Measures].[Labor Cost]) OR IsEmpty([Measures].[Net Invoiced Amount]), NULL,
+        [Measures].[Net Invoiced Amount] - [Measures].[Labor Cost]),
+ FORMAT_STRING = "#,##0", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Business Metrics', ASSOCIATED_MEASURE_GROUP = 'Invoices';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Margin %]
+ AS IIF(IsEmpty([Measures].[Gross Margin]) OR [Measures].[Net Invoiced Amount] = 0, NULL,
+        [Measures].[Gross Margin] / [Measures].[Net Invoiced Amount]),
+ FORMAT_STRING = "0.0%", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Business Metrics', ASSOCIATED_MEASURE_GROUP = 'Invoices';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Budget Utilization %]
+ AS IIF(IsEmpty([Measures].[Labor Cost]) OR IsEmpty([Measures].[Budget]) OR [Measures].[Budget] = 0, NULL,
+        [Measures].[Labor Cost] / [Measures].[Budget]),
+ FORMAT_STRING = "0.0%", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Business Metrics', ASSOCIATED_MEASURE_GROUP = 'Project Budget';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Bonus Share of Gross Pay]
+ AS IIF([Measures].[Gross Pay] = 0, NULL, [Measures].[Bonus] / [Measures].[Gross Pay]),
+ FORMAT_STRING = "0.0%", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Business Metrics', ASSOCIATED_MEASURE_GROUP = 'Salaries';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Labor Cost 3M Moving Avg]
+ AS IIF([Date].[Calendar].CurrentMember.Level.Name <> "Month", NULL,
+        IIF([Date].[Calendar].CurrentMember.Lag(2) IS NULL, NULL,
+            Avg([Date].[Calendar].CurrentMember.Lag(2) : [Date].[Calendar].CurrentMember,
+                [Measures].[Labor Cost]))),
+ FORMAT_STRING = "#,##0", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Moving Averages', ASSOCIATED_MEASURE_GROUP = 'Work Reports';
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Hours 3M Moving Avg]
+ AS IIF([Date].[Calendar].CurrentMember.Level.Name <> "Month", NULL,
+        IIF([Date].[Calendar].CurrentMember.Lag(2) IS NULL, NULL,
+            Avg([Date].[Calendar].CurrentMember.Lag(2) : [Date].[Calendar].CurrentMember,
+                [Measures].[Hours Worked]))),
+ FORMAT_STRING = "#,##0.0", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Moving Averages', ASSOCIATED_MEASURE_GROUP = 'Work Reports';
+
+CREATE SET CURRENTCUBE.[Top 10 Projects by Labor Cost]
+ AS TopCount([Project].[Project].[Project].Members, 10, [Measures].[Labor Cost]);
+
+CREATE SET CURRENTCUBE.[Top 10 Customers by Invoiced Amount]
+ AS TopCount([Customer].[Customer].[Customer].Members, 10, [Measures].[Net Invoiced Amount]);
+
+CREATE SET CURRENTCUBE.[Top 10 Employees by Hours]
+ AS TopCount([Employee].[Employee].[Employee].Members, 10, [Measures].[Hours Worked]);
+
+CREATE SET CURRENTCUBE.[Projects Ranked by Labor Cost]
+ AS Order([Project].[Project].[Project].Members, [Measures].[Labor Cost], BDESC);
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Project Rank by Labor Cost]
+ AS IIF([Project].[Project].CurrentMember.Level.Ordinal = 0, NULL,
+        Rank([Project].[Project].CurrentMember, [Projects Ranked by Labor Cost])),
+ FORMAT_STRING = "#,##0", VISIBLE = 1,
+ DISPLAY_FOLDER = 'Ranking', ASSOCIATED_MEASURE_GROUP = 'Work Reports';
