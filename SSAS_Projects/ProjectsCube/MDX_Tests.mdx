@@ -1,0 +1,38 @@
+
+SELECT { [Measures].[Labor Cost], [Measures].[Labor Cost YTD], [Measures].[Labor Cost PY],
+         [Measures].[Labor Cost YoY %], [Measures].[Labor Cost MoM %], [Measures].[Labor Cost 3M Moving Avg] } ON COLUMNS,
+       NON EMPTY [Date].[Calendar].[Month].Members ON ROWS
+FROM [ProjectsCube];
+
+
+SELECT { [Measures].[Labor Cost], [Measures].[Labor Cost PY], [Measures].[Labor Cost YoY %], [Measures].[Hours Worked] } ON COLUMNS,
+       NON EMPTY [Date].[Calendar].[Year].Members ON ROWS
+FROM [ProjectsCube];
+
+
+SELECT { [Measures].[Labor Cost], [Measures].[Labor Cost % of Total], [Measures].[Project Rank by Labor Cost] } ON COLUMNS,
+       [Top 10 Projects by Labor Cost] ON ROWS
+FROM [ProjectsCube];
+
+
+SELECT { [Measures].[Budget], [Measures].[Labor Cost], [Measures].[Net Invoiced Amount],
+         [Measures].[Gross Margin], [Measures].[Margin %], [Measures].[Budget Utilization %] } ON COLUMNS,
+       [Project].[By Category].[Category].Members ON ROWS
+FROM [ProjectsCube];
+
+
+SELECT { [Measures].[Net Invoiced Amount], [Measures].[Paid Amount], [Measures].[Debt Amount], [Measures].[Collection Rate] } ON COLUMNS,
+       [Top 10 Customers by Invoiced Amount] ON ROWS
+FROM [ProjectsCube];
+
+
+SELECT { [Measures].[Gross Pay], [Measures].[Net Pay], [Measures].[Average Net Pay], [Measures].[Bonus Share of Gross Pay] } ON COLUMNS,
+       NON EMPTY [Employee].[By Position].[Position].Members ON ROWS
+FROM [ProjectsCube];
+
+
+SELECT { KPIValue("Collection Rate"), KPIGoal("Collection Rate"), KPIStatus("Collection Rate"), KPITrend("Collection Rate") } ON COLUMNS,
+       { [Date].[Calendar].[Year].&[2021] : [Date].[Calendar].[Year].&[2026] } ON ROWS
+FROM [ProjectsCube];
+
+SELECT MEASUREGROUP_NAME, MEASURE_NAME FROM $SYSTEM.MDSCHEMA_MEASURES WHERE CUBE_NAME = 'ProjectsCube' ORDER BY MEASUREGROUP_NAME;
